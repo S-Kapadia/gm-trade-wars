@@ -1,0 +1,64 @@
+{
+  "cap": 40.0,
+  "teams": {
+    "Your Team": {
+      "picks": ["Your Team 2027 1st", "Your Team 2027 3rd", "Your Team 2028 2nd"],
+      "players": [
+        {"name": "Marcus Doyle", "pos": "C", "age": 36, "cap_hit": 7.5, "rating": 78},
+        {"name": "Theo Brandt", "pos": "D", "age": 34, "cap_hit": 6.8, "rating": 75},
+        {"name": "Sully Kowalski", "pos": "RW", "age": 33, "cap_hit": 5.5, "rating": 73},
+        {"name": "Jonas Reyes", "pos": "C", "age": 22, "cap_hit": 2.1, "rating": 84},
+        {"name": "Eli Vance", "pos": "LW", "age": 23, "cap_hit": 2.4, "rating": 82},
+        {"name": "Danny Okafor", "pos": "D", "age": 27, "cap_hit": 4.2, "rating": 70},
+        {"name": "Petr Vasko", "pos": "D", "age": 29, "cap_hit": 3.8, "rating": 68},
+        {"name": "Mikael Holt", "pos": "G", "age": 31, "cap_hit": 5.2, "rating": 72}
+      ]
+    },
+    "Saskatoon": {
+      "picks": [
+        "Saskatoon 2027 1st",
+        "Saskatoon 2027 2nd",
+        "Saskatoon 2027 3rd",
+        "Saskatoon 2028 1st",
+        "Saskatoon 2028 2nd",
+        "Saskatoon 2028 3rd"
+      ],
+      "players": [
+        {"name": "Riley Tanaka", "pos": "C", "age": 20, "cap_hit": 2.4, "rating": 83},
+        {"name": "Dmitri Volkov", "pos": "D", "age": 23, "cap_hit": 3.6, "rating": 80},
+        {"name": "Owen Beaulieu", "pos": "LW", "age": 21, "cap_hit": 2.2, "rating": 77},
+        {"name": "Zack Pelletier", "pos": "RW", "age": 22, "cap_hit": 2.9, "rating": 75},
+        {"name": "Soren Kallas", "pos": "D", "age": 21, "cap_hit": 1.7, "rating": 71},
+        {"name": "Max Ferraro", "pos": "D", "age": 24, "cap_hit": 3.3, "rating": 73},
+        {"name": "Leon Ashworth", "pos": "C", "age": 25, "cap_hit": 4.8, "rating": 76},
+        {"name": "Casey Nordahl", "pos": "G", "age": 23, "cap_hit": 2.1, "rating": 70}
+      ]
+    },
+    "Quebec": {
+      "picks": ["Quebec 2027 3rd", "Quebec 2028 2nd"],
+      "players": [
+        {"name": "Alexandre Fournier", "pos": "C", "age": 29, "cap_hit": 8.2, "rating": 91},
+        {"name": "Marc-Andre Lemoyne", "pos": "LW", "age": 31, "cap_hit": 6.3, "rating": 87},
+        {"name": "Nikolai Petrov", "pos": "RW", "age": 28, "cap_hit": 5.8, "rating": 85},
+        {"name": "Tomas Hruska", "pos": "D", "age": 30, "cap_hit": 5.2, "rating": 84},
+        {"name": "Jean-Philippe Cote", "pos": "D", "age": 33, "cap_hit": 4.0, "rating": 79},
+        {"name": "Sebastien Roy", "pos": "D", "age": 26, "cap_hit": 3.0, "rating": 80},
+        {"name": "Remy Gagnon", "pos": "LW", "age": 32, "cap_hit": 2.2, "rating": 74},
+        {"name": "Olivier Brassard", "pos": "G", "age": 29, "cap_hit": 4.8, "rating": 88}
+      ]
+    },
+    "Hartford": {
+      "picks": ["Hartford 2027 2nd", "Hartford 2028 3rd"],
+      "players": [
+        {"name": "Dex Callahan", "pos": "RW", "age": 30, "cap_hit": 8.5, "rating": 74},
+        {"name": "Blaine Whitfield", "pos": "D", "age": 29, "cap_hit": 7.2, "rating": 71},
+        {"name": "Corey Jarvis", "pos": "C", "age": 27, "cap_hit": 4.1, "rating": 76},
+        {"name": "Travis Nowak", "pos": "LW", "age": 25, "cap_hit": 3.3, "rating": 75},
+        {"name": "Guillermo Suarez", "pos": "D", "age": 28, "cap_hit": 3.6, "rating": 73},
+        {"name": "Nate Birchwood", "pos": "D", "age": 31, "cap_hit": 2.9, "rating": 70},
+        {"name": "Andre Castellano", "pos": "RW", "age": 24, "cap_hit": 2.6, "rating": 72},
+        {"name": "Victor Hemsworth", "pos": "G", "age": 30, "cap_hit": 4.6, "rating": 77}
+      ]
+    }
+  }
+}
