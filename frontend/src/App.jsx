@@ -5,7 +5,6 @@ import Chat from "./components/Chat.jsx";
 import CounterCard from "./components/CounterCard.jsx";
 import "./App.css";
 
-const RIVALS = ["Saskatoon", "Quebec", "Hartford"];
 const USER_TEAM = "Your Team";
 
 let nextId = 1;
@@ -13,16 +12,35 @@ function makeMessage(role, text) {
   return { id: nextId++, role, text };
 }
 
+function formatPersona(persona) {
+  return persona
+    .split("_")
+    .map((word) => word[0].toUpperCase() + word.slice(1))
+    .join(" ");
+}
+
 export default function App() {
   const [league, setLeague] = useState(null);
-  const [selectedRival, setSelectedRival] = useState(RIVALS[0]);
+  const [selectedRival, setSelectedRival] = useState(null);
   const [messages, setMessages] = useState([]);
   const [pendingCounter, setPendingCounter] = useState(null);
   const [loading, setLoading] = useState(false);
 
+  const rivalNames = league
+    ? Object.keys(league.teams)
+        .filter((name) => name !== USER_TEAM)
+        .sort()
+    : [];
+
   useEffect(() => {
     fetchLeague();
   }, []);
+
+  useEffect(() => {
+    if (league && selectedRival === null) {
+      setSelectedRival(rivalNames[0]);
+    }
+  }, [league]);
 
   function fetchLeague() {
     return fetch(`${API_BASE}/league`)
@@ -123,10 +141,10 @@ export default function App() {
 
         <div className="rival-select-row">
           <label htmlFor="rival-select">Rival GM</label>
-          <select id="rival-select" value={selectedRival} onChange={handleRivalChange}>
-            {RIVALS.map((r) => (
-              <option key={r} value={r}>
-                {r}
+          <select id="rival-select" value={selectedRival || ""} onChange={handleRivalChange}>
+            {rivalNames.map((name) => (
+              <option key={name} value={name}>
+                {name} ({formatPersona(league.teams[name].gm_persona)})
               </option>
             ))}
           </select>

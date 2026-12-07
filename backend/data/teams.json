@@ -2,16 +2,101 @@
   "cap": 40.0,
   "teams": {
     "Your Team": {
-      "picks": ["Your Team 2027 1st", "Your Team 2027 3rd", "Your Team 2028 2nd"],
+      "picks": [
+        "Your Team 2027 1st",
+        "Your Team 2027 2nd",
+        "Your Team 2027 3rd",
+        "Your Team 2027 4th",
+        "Your Team 2027 5th",
+        "Your Team 2027 6th",
+        "Your Team 2027 7th",
+        "Your Team 2028 1st",
+        "Your Team 2028 2nd",
+        "Your Team 2028 3rd",
+        "Your Team 2028 4th",
+        "Your Team 2028 5th",
+        "Your Team 2028 6th",
+        "Your Team 2028 7th",
+        "Your Team 2029 1st",
+        "Your Team 2029 2nd",
+        "Your Team 2029 3rd",
+        "Your Team 2029 4th",
+        "Your Team 2029 5th",
+        "Your Team 2029 6th",
+        "Your Team 2029 7th",
+        "Your Team 2030 1st",
+        "Your Team 2030 2nd",
+        "Your Team 2030 3rd",
+        "Your Team 2030 4th",
+        "Your Team 2030 5th",
+        "Your Team 2030 6th",
+        "Your Team 2030 7th"
+      ],
       "players": [
-        {"name": "Marcus Doyle", "pos": "C", "age": 36, "cap_hit": 7.5, "rating": 78},
-        {"name": "Theo Brandt", "pos": "D", "age": 34, "cap_hit": 6.8, "rating": 75},
-        {"name": "Sully Kowalski", "pos": "RW", "age": 33, "cap_hit": 5.5, "rating": 73},
-        {"name": "Jonas Reyes", "pos": "C", "age": 22, "cap_hit": 2.1, "rating": 84},
-        {"name": "Eli Vance", "pos": "LW", "age": 23, "cap_hit": 2.4, "rating": 82},
-        {"name": "Danny Okafor", "pos": "D", "age": 27, "cap_hit": 4.2, "rating": 70},
-        {"name": "Petr Vasko", "pos": "D", "age": 29, "cap_hit": 3.8, "rating": 68},
-        {"name": "Mikael Holt", "pos": "G", "age": 31, "cap_hit": 5.2, "rating": 72}
+        {
+          "name": "Aldo Okonkwo",
+          "pos": "D",
+          "age": 21,
+          "rating": 88,
+          "potential": 96,
+          "cap_hit": 2.2
+        },
+        {
+          "name": "Bastian Vasquez",
+          "pos": "C",
+          "age": 29,
+          "rating": 94,
+          "potential": 94,
+          "cap_hit": 7.7
+        },
+        {
+          "name": "Gavin Whitlock",
+          "pos": "LW",
+          "age": 34,
+          "rating": 80,
+          "potential": 80,
+          "cap_hit": 2.2
+        },
+        {
+          "name": "Hugo Zeller",
+          "pos": "RW",
+          "age": 38,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 3.1
+        },
+        {
+          "name": "Caleb Okonkwo",
+          "pos": "D",
+          "age": 21,
+          "rating": 81,
+          "potential": 93,
+          "cap_hit": 2.1
+        },
+        {
+          "name": "Rhys Esterly",
+          "pos": "C",
+          "age": 28,
+          "rating": 91,
+          "potential": 92,
+          "cap_hit": 7.1
+        },
+        {
+          "name": "Rhys Kessler",
+          "pos": "G",
+          "age": 30,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 6.9
+        },
+        {
+          "name": "Caleb Underhill",
+          "pos": "D",
+          "age": 33,
+          "rating": 81,
+          "potential": 81,
+          "cap_hit": 5.8
+        }
       ]
     },
     "Saskatoon": {
@@ -19,46 +104,3069 @@
         "Saskatoon 2027 1st",
         "Saskatoon 2027 2nd",
         "Saskatoon 2027 3rd",
+        "Saskatoon 2027 4th",
+        "Saskatoon 2027 5th",
+        "Saskatoon 2027 6th",
+        "Saskatoon 2027 7th",
         "Saskatoon 2028 1st",
         "Saskatoon 2028 2nd",
-        "Saskatoon 2028 3rd"
+        "Saskatoon 2028 3rd",
+        "Saskatoon 2028 4th",
+        "Saskatoon 2028 5th",
+        "Saskatoon 2028 6th",
+        "Saskatoon 2028 7th",
+        "Saskatoon 2029 1st",
+        "Saskatoon 2029 2nd",
+        "Saskatoon 2029 3rd",
+        "Saskatoon 2029 4th",
+        "Saskatoon 2029 5th",
+        "Saskatoon 2029 6th",
+        "Saskatoon 2029 7th",
+        "Saskatoon 2030 1st",
+        "Saskatoon 2030 2nd",
+        "Saskatoon 2030 3rd",
+        "Saskatoon 2030 4th",
+        "Saskatoon 2030 5th",
+        "Saskatoon 2030 6th",
+        "Saskatoon 2030 7th"
       ],
       "players": [
-        {"name": "Riley Tanaka", "pos": "C", "age": 20, "cap_hit": 2.4, "rating": 83},
-        {"name": "Dmitri Volkov", "pos": "D", "age": 23, "cap_hit": 3.6, "rating": 80},
-        {"name": "Owen Beaulieu", "pos": "LW", "age": 21, "cap_hit": 2.2, "rating": 77},
-        {"name": "Zack Pelletier", "pos": "RW", "age": 22, "cap_hit": 2.9, "rating": 75},
-        {"name": "Soren Kallas", "pos": "D", "age": 21, "cap_hit": 1.7, "rating": 71},
-        {"name": "Max Ferraro", "pos": "D", "age": 24, "cap_hit": 3.3, "rating": 73},
-        {"name": "Leon Ashworth", "pos": "C", "age": 25, "cap_hit": 4.8, "rating": 76},
-        {"name": "Casey Nordahl", "pos": "G", "age": 23, "cap_hit": 2.1, "rating": 70}
-      ]
+        {
+          "name": "Nolan Lindgren",
+          "pos": "D",
+          "age": 24,
+          "rating": 77,
+          "potential": 80,
+          "cap_hit": 2.3
+        },
+        {
+          "name": "Zane Tverdal",
+          "pos": "G",
+          "age": 20,
+          "rating": 79,
+          "potential": 90,
+          "cap_hit": 1.3
+        },
+        {
+          "name": "Zane Ivarsson",
+          "pos": "D",
+          "age": 20,
+          "rating": 74,
+          "potential": 83,
+          "cap_hit": 2.2
+        },
+        {
+          "name": "Ivo Brennan",
+          "pos": "RW",
+          "age": 20,
+          "rating": 81,
+          "potential": 93,
+          "cap_hit": 2.2
+        },
+        {
+          "name": "Uri Marchetti",
+          "pos": "LW",
+          "age": 22,
+          "rating": 83,
+          "potential": 92,
+          "cap_hit": 4.9
+        },
+        {
+          "name": "Dante Pruitt",
+          "pos": "C",
+          "age": 27,
+          "rating": 94,
+          "potential": 96,
+          "cap_hit": 7.5
+        },
+        {
+          "name": "Soren Jovanovic",
+          "pos": "C",
+          "age": 22,
+          "rating": 71,
+          "potential": 76,
+          "cap_hit": 2.8
+        },
+        {
+          "name": "Zane Draven",
+          "pos": "D",
+          "age": 18,
+          "rating": 65,
+          "potential": 77,
+          "cap_hit": 1.6
+        }
+      ],
+      "gm_persona": "rebuilder"
     },
     "Quebec": {
-      "picks": ["Quebec 2027 3rd", "Quebec 2028 2nd"],
+      "picks": [
+        "Quebec 2027 1st",
+        "Quebec 2027 2nd",
+        "Quebec 2027 3rd",
+        "Quebec 2027 4th",
+        "Quebec 2027 5th",
+        "Quebec 2027 6th",
+        "Quebec 2027 7th",
+        "Quebec 2028 1st",
+        "Quebec 2028 2nd",
+        "Quebec 2028 3rd",
+        "Quebec 2028 4th",
+        "Quebec 2028 5th",
+        "Quebec 2028 6th",
+        "Quebec 2028 7th",
+        "Quebec 2029 1st",
+        "Quebec 2029 2nd",
+        "Quebec 2029 3rd",
+        "Quebec 2029 4th",
+        "Quebec 2029 5th",
+        "Quebec 2029 6th",
+        "Quebec 2029 7th",
+        "Quebec 2030 1st",
+        "Quebec 2030 2nd",
+        "Quebec 2030 3rd",
+        "Quebec 2030 4th",
+        "Quebec 2030 5th",
+        "Quebec 2030 6th",
+        "Quebec 2030 7th"
+      ],
       "players": [
-        {"name": "Alexandre Fournier", "pos": "C", "age": 29, "cap_hit": 8.2, "rating": 91},
-        {"name": "Marc-Andre Lemoyne", "pos": "LW", "age": 31, "cap_hit": 6.3, "rating": 87},
-        {"name": "Nikolai Petrov", "pos": "RW", "age": 28, "cap_hit": 5.8, "rating": 85},
-        {"name": "Tomas Hruska", "pos": "D", "age": 30, "cap_hit": 5.2, "rating": 84},
-        {"name": "Jean-Philippe Cote", "pos": "D", "age": 33, "cap_hit": 4.0, "rating": 79},
-        {"name": "Sebastien Roy", "pos": "D", "age": 26, "cap_hit": 3.0, "rating": 80},
-        {"name": "Remy Gagnon", "pos": "LW", "age": 32, "cap_hit": 2.2, "rating": 74},
-        {"name": "Olivier Brassard", "pos": "G", "age": 29, "cap_hit": 4.8, "rating": 88}
-      ]
+        {
+          "name": "Kieran Novak",
+          "pos": "RW",
+          "age": 24,
+          "rating": 85,
+          "potential": 89,
+          "cap_hit": 3.0
+        },
+        {
+          "name": "Tobias Lindgren",
+          "pos": "D",
+          "age": 29,
+          "rating": 95,
+          "potential": 95,
+          "cap_hit": 6.4
+        },
+        {
+          "name": "Pierre Galloway",
+          "pos": "C",
+          "age": 33,
+          "rating": 87,
+          "potential": 87,
+          "cap_hit": 5.8
+        },
+        {
+          "name": "Caleb Whitlock",
+          "pos": "LW",
+          "age": 32,
+          "rating": 89,
+          "potential": 89,
+          "cap_hit": 6.0
+        },
+        {
+          "name": "Finn Galloway",
+          "pos": "C",
+          "age": 29,
+          "rating": 87,
+          "potential": 87,
+          "cap_hit": 4.7
+        },
+        {
+          "name": "Henrik Radley",
+          "pos": "G",
+          "age": 26,
+          "rating": 85,
+          "potential": 86,
+          "cap_hit": 4.6
+        },
+        {
+          "name": "Felix Radley",
+          "pos": "D",
+          "age": 28,
+          "rating": 85,
+          "potential": 86,
+          "cap_hit": 4.6
+        },
+        {
+          "name": "Finn Underhill",
+          "pos": "D",
+          "age": 31,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 4.8
+        }
+      ],
+      "gm_persona": "contender"
     },
     "Hartford": {
-      "picks": ["Hartford 2027 2nd", "Hartford 2028 3rd"],
+      "picks": [
+        "Hartford 2027 1st",
+        "Hartford 2027 2nd",
+        "Hartford 2027 3rd",
+        "Hartford 2027 4th",
+        "Hartford 2027 5th",
+        "Hartford 2027 6th",
+        "Hartford 2027 7th",
+        "Hartford 2028 1st",
+        "Hartford 2028 2nd",
+        "Hartford 2028 3rd",
+        "Hartford 2028 4th",
+        "Hartford 2028 5th",
+        "Hartford 2028 6th",
+        "Hartford 2028 7th",
+        "Hartford 2029 1st",
+        "Hartford 2029 2nd",
+        "Hartford 2029 3rd",
+        "Hartford 2029 4th",
+        "Hartford 2029 5th",
+        "Hartford 2029 6th",
+        "Hartford 2029 7th",
+        "Hartford 2030 1st",
+        "Hartford 2030 2nd",
+        "Hartford 2030 3rd",
+        "Hartford 2030 4th",
+        "Hartford 2030 5th",
+        "Hartford 2030 6th",
+        "Hartford 2030 7th"
+      ],
       "players": [
-        {"name": "Dex Callahan", "pos": "RW", "age": 30, "cap_hit": 8.5, "rating": 74},
-        {"name": "Blaine Whitfield", "pos": "D", "age": 29, "cap_hit": 7.2, "rating": 71},
-        {"name": "Corey Jarvis", "pos": "C", "age": 27, "cap_hit": 4.1, "rating": 76},
-        {"name": "Travis Nowak", "pos": "LW", "age": 25, "cap_hit": 3.3, "rating": 75},
-        {"name": "Guillermo Suarez", "pos": "D", "age": 28, "cap_hit": 3.6, "rating": 73},
-        {"name": "Nate Birchwood", "pos": "D", "age": 31, "cap_hit": 2.9, "rating": 70},
-        {"name": "Andre Castellano", "pos": "RW", "age": 24, "cap_hit": 2.6, "rating": 72},
-        {"name": "Victor Hemsworth", "pos": "G", "age": 30, "cap_hit": 4.6, "rating": 77}
-      ]
+        {
+          "name": "Zane Eastman",
+          "pos": "C",
+          "age": 25,
+          "rating": 84,
+          "potential": 87,
+          "cap_hit": 3.7
+        },
+        {
+          "name": "Caleb Fenwick",
+          "pos": "D",
+          "age": 29,
+          "rating": 78,
+          "potential": 78,
+          "cap_hit": 8.0
+        },
+        {
+          "name": "Viktor Lindgren",
+          "pos": "LW",
+          "age": 27,
+          "rating": 87,
+          "potential": 90,
+          "cap_hit": 6.1
+        },
+        {
+          "name": "Kai Farrow",
+          "pos": "D",
+          "age": 35,
+          "rating": 82,
+          "potential": 82,
+          "cap_hit": 5.2
+        },
+        {
+          "name": "Lucas Underhill",
+          "pos": "D",
+          "age": 24,
+          "rating": 88,
+          "potential": 93,
+          "cap_hit": 4.3
+        },
+        {
+          "name": "Kieran Lindgren",
+          "pos": "RW",
+          "age": 21,
+          "rating": 76,
+          "potential": 85,
+          "cap_hit": 1.6
+        },
+        {
+          "name": "Wyatt Draven",
+          "pos": "G",
+          "age": 27,
+          "rating": 90,
+          "potential": 93,
+          "cap_hit": 6.9
+        },
+        {
+          "name": "Uri Bellamy",
+          "pos": "C",
+          "age": 21,
+          "rating": 78,
+          "potential": 88,
+          "cap_hit": 2.3
+        }
+      ],
+      "gm_persona": "egomaniac"
+    },
+    "Millbrook": {
+      "picks": [
+        "Millbrook 2027 1st",
+        "Millbrook 2027 2nd",
+        "Millbrook 2027 3rd",
+        "Millbrook 2027 4th",
+        "Millbrook 2027 5th",
+        "Millbrook 2027 6th",
+        "Millbrook 2027 7th",
+        "Millbrook 2028 1st",
+        "Millbrook 2028 2nd",
+        "Millbrook 2028 3rd",
+        "Millbrook 2028 4th",
+        "Millbrook 2028 5th",
+        "Millbrook 2028 6th",
+        "Millbrook 2028 7th",
+        "Millbrook 2029 1st",
+        "Millbrook 2029 2nd",
+        "Millbrook 2029 3rd",
+        "Millbrook 2029 4th",
+        "Millbrook 2029 5th",
+        "Millbrook 2029 6th",
+        "Millbrook 2029 7th",
+        "Millbrook 2030 1st",
+        "Millbrook 2030 2nd",
+        "Millbrook 2030 3rd",
+        "Millbrook 2030 4th",
+        "Millbrook 2030 5th",
+        "Millbrook 2030 6th",
+        "Millbrook 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Emil Okonkwo",
+          "pos": "C",
+          "age": 44,
+          "rating": 65,
+          "potential": 65,
+          "cap_hit": 0.8
+        },
+        {
+          "name": "Elias Radley",
+          "pos": "RW",
+          "age": 23,
+          "rating": 75,
+          "potential": 81,
+          "cap_hit": 3.8
+        },
+        {
+          "name": "Quinn Lindqvist",
+          "pos": "C",
+          "age": 23,
+          "rating": 80,
+          "potential": 87,
+          "cap_hit": 4.7
+        },
+        {
+          "name": "Bastian Novak",
+          "pos": "D",
+          "age": 26,
+          "rating": 80,
+          "potential": 80,
+          "cap_hit": 4.6
+        },
+        {
+          "name": "Aaron Iverson",
+          "pos": "D",
+          "age": 30,
+          "rating": 84,
+          "potential": 84,
+          "cap_hit": 6.1
+        },
+        {
+          "name": "Bastian Esterly",
+          "pos": "D",
+          "age": 34,
+          "rating": 82,
+          "potential": 82,
+          "cap_hit": 5.1
+        },
+        {
+          "name": "Gideon Tverdal",
+          "pos": "G",
+          "age": 32,
+          "rating": 88,
+          "potential": 88,
+          "cap_hit": 7.5
+        },
+        {
+          "name": "Yusuf Lindqvist",
+          "pos": "LW",
+          "age": 26,
+          "rating": 91,
+          "potential": 94,
+          "cap_hit": 7.1
+        }
+      ],
+      "gm_persona": "rebuilder"
+    },
+    "Cresthaven": {
+      "picks": [
+        "Cresthaven 2027 1st",
+        "Cresthaven 2027 2nd",
+        "Cresthaven 2027 3rd",
+        "Cresthaven 2027 4th",
+        "Cresthaven 2027 5th",
+        "Cresthaven 2027 6th",
+        "Cresthaven 2027 7th",
+        "Cresthaven 2028 1st",
+        "Cresthaven 2028 2nd",
+        "Cresthaven 2028 3rd",
+        "Cresthaven 2028 4th",
+        "Cresthaven 2028 5th",
+        "Cresthaven 2028 6th",
+        "Cresthaven 2028 7th",
+        "Cresthaven 2029 1st",
+        "Cresthaven 2029 2nd",
+        "Cresthaven 2029 3rd",
+        "Cresthaven 2029 4th",
+        "Cresthaven 2029 5th",
+        "Cresthaven 2029 6th",
+        "Cresthaven 2029 7th",
+        "Cresthaven 2030 1st",
+        "Cresthaven 2030 2nd",
+        "Cresthaven 2030 3rd",
+        "Cresthaven 2030 4th",
+        "Cresthaven 2030 5th",
+        "Cresthaven 2030 6th",
+        "Cresthaven 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Gideon Farrow",
+          "pos": "LW",
+          "age": 28,
+          "rating": 88,
+          "potential": 88,
+          "cap_hit": 5.9
+        },
+        {
+          "name": "Tobias Okonkwo",
+          "pos": "C",
+          "age": 31,
+          "rating": 82,
+          "potential": 82,
+          "cap_hit": 5.5
+        },
+        {
+          "name": "Elias Eastman",
+          "pos": "D",
+          "age": 31,
+          "rating": 75,
+          "potential": 75,
+          "cap_hit": 3.7
+        },
+        {
+          "name": "Jasper Hawkins",
+          "pos": "D",
+          "age": 29,
+          "rating": 89,
+          "potential": 90,
+          "cap_hit": 6.1
+        },
+        {
+          "name": "Dante Draven",
+          "pos": "G",
+          "age": 30,
+          "rating": 82,
+          "potential": 82,
+          "cap_hit": 5.3
+        },
+        {
+          "name": "Milo Underhill",
+          "pos": "RW",
+          "age": 24,
+          "rating": 84,
+          "potential": 88,
+          "cap_hit": 3.2
+        },
+        {
+          "name": "Joaquin Dubois",
+          "pos": "D",
+          "age": 38,
+          "rating": 75,
+          "potential": 75,
+          "cap_hit": 5.9
+        },
+        {
+          "name": "Pierre Radley",
+          "pos": "C",
+          "age": 33,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 4.4
+        }
+      ],
+      "gm_persona": "contender"
+    },
+    "Ashcombe": {
+      "picks": [
+        "Ashcombe 2027 1st",
+        "Ashcombe 2027 2nd",
+        "Ashcombe 2027 3rd",
+        "Ashcombe 2027 4th",
+        "Ashcombe 2027 5th",
+        "Ashcombe 2027 6th",
+        "Ashcombe 2027 7th",
+        "Ashcombe 2028 1st",
+        "Ashcombe 2028 2nd",
+        "Ashcombe 2028 3rd",
+        "Ashcombe 2028 4th",
+        "Ashcombe 2028 5th",
+        "Ashcombe 2028 6th",
+        "Ashcombe 2028 7th",
+        "Ashcombe 2029 1st",
+        "Ashcombe 2029 2nd",
+        "Ashcombe 2029 3rd",
+        "Ashcombe 2029 4th",
+        "Ashcombe 2029 5th",
+        "Ashcombe 2029 6th",
+        "Ashcombe 2029 7th",
+        "Ashcombe 2030 1st",
+        "Ashcombe 2030 2nd",
+        "Ashcombe 2030 3rd",
+        "Ashcombe 2030 4th",
+        "Ashcombe 2030 5th",
+        "Ashcombe 2030 6th",
+        "Ashcombe 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Nolan Esterly",
+          "pos": "LW",
+          "age": 28,
+          "rating": 82,
+          "potential": 83,
+          "cap_hit": 4.3
+        },
+        {
+          "name": "Leif Bellamy",
+          "pos": "C",
+          "age": 26,
+          "rating": 91,
+          "potential": 93,
+          "cap_hit": 6.1
+        },
+        {
+          "name": "Aldo Jovanovic",
+          "pos": "D",
+          "age": 34,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 4.6
+        },
+        {
+          "name": "Finn Bellamy",
+          "pos": "D",
+          "age": 34,
+          "rating": 85,
+          "potential": 85,
+          "cap_hit": 1.5
+        },
+        {
+          "name": "Isaiah Osgood",
+          "pos": "D",
+          "age": 29,
+          "rating": 93,
+          "potential": 94,
+          "cap_hit": 6.2
+        },
+        {
+          "name": "Dante Lindqvist",
+          "pos": "C",
+          "age": 27,
+          "rating": 94,
+          "potential": 96,
+          "cap_hit": 6.4
+        },
+        {
+          "name": "Aldo Quintero",
+          "pos": "G",
+          "age": 23,
+          "rating": 77,
+          "potential": 84,
+          "cap_hit": 3.4
+        },
+        {
+          "name": "Caleb Bellamy",
+          "pos": "RW",
+          "age": 33,
+          "rating": 73,
+          "potential": 73,
+          "cap_hit": 7.4
+        }
+      ],
+      "gm_persona": "egomaniac"
+    },
+    "Hollowford": {
+      "picks": [
+        "Hollowford 2027 1st",
+        "Hollowford 2027 2nd",
+        "Hollowford 2027 3rd",
+        "Hollowford 2027 4th",
+        "Hollowford 2027 5th",
+        "Hollowford 2027 6th",
+        "Hollowford 2027 7th",
+        "Hollowford 2028 1st",
+        "Hollowford 2028 2nd",
+        "Hollowford 2028 3rd",
+        "Hollowford 2028 4th",
+        "Hollowford 2028 5th",
+        "Hollowford 2028 6th",
+        "Hollowford 2028 7th",
+        "Hollowford 2029 1st",
+        "Hollowford 2029 2nd",
+        "Hollowford 2029 3rd",
+        "Hollowford 2029 4th",
+        "Hollowford 2029 5th",
+        "Hollowford 2029 6th",
+        "Hollowford 2029 7th",
+        "Hollowford 2030 1st",
+        "Hollowford 2030 2nd",
+        "Hollowford 2030 3rd",
+        "Hollowford 2030 4th",
+        "Hollowford 2030 5th",
+        "Hollowford 2030 6th",
+        "Hollowford 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Elias Carrow",
+          "pos": "G",
+          "age": 21,
+          "rating": 86,
+          "potential": 99,
+          "cap_hit": 1.4
+        },
+        {
+          "name": "Kai Lindgren",
+          "pos": "D",
+          "age": 30,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 5.9
+        },
+        {
+          "name": "Dawson Galloway",
+          "pos": "RW",
+          "age": 27,
+          "rating": 82,
+          "potential": 84,
+          "cap_hit": 4.8
+        },
+        {
+          "name": "Elias Dubois",
+          "pos": "LW",
+          "age": 22,
+          "rating": 79,
+          "potential": 86,
+          "cap_hit": 4.4
+        },
+        {
+          "name": "Felix Pruitt",
+          "pos": "D",
+          "age": 34,
+          "rating": 77,
+          "potential": 77,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Joaquin Grafton",
+          "pos": "C",
+          "age": 27,
+          "rating": 99,
+          "potential": 99,
+          "cap_hit": 8.7
+        },
+        {
+          "name": "Emil Holloway",
+          "pos": "D",
+          "age": 26,
+          "rating": 86,
+          "potential": 88,
+          "cap_hit": 6.0
+        },
+        {
+          "name": "Milo Esterly",
+          "pos": "C",
+          "age": 34,
+          "rating": 85,
+          "potential": 85,
+          "cap_hit": 3.2
+        }
+      ],
+      "gm_persona": "balanced"
+    },
+    "Pinehollow": {
+      "picks": [
+        "Pinehollow 2027 1st",
+        "Pinehollow 2027 2nd",
+        "Pinehollow 2027 3rd",
+        "Pinehollow 2027 4th",
+        "Pinehollow 2027 5th",
+        "Pinehollow 2027 6th",
+        "Pinehollow 2027 7th",
+        "Pinehollow 2028 1st",
+        "Pinehollow 2028 2nd",
+        "Pinehollow 2028 3rd",
+        "Pinehollow 2028 4th",
+        "Pinehollow 2028 5th",
+        "Pinehollow 2028 6th",
+        "Pinehollow 2028 7th",
+        "Pinehollow 2029 1st",
+        "Pinehollow 2029 2nd",
+        "Pinehollow 2029 3rd",
+        "Pinehollow 2029 4th",
+        "Pinehollow 2029 5th",
+        "Pinehollow 2029 6th",
+        "Pinehollow 2029 7th",
+        "Pinehollow 2030 1st",
+        "Pinehollow 2030 2nd",
+        "Pinehollow 2030 3rd",
+        "Pinehollow 2030 4th",
+        "Pinehollow 2030 5th",
+        "Pinehollow 2030 6th",
+        "Pinehollow 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Aldo Grafton",
+          "pos": "G",
+          "age": 32,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 6.3
+        },
+        {
+          "name": "Felix Sorrentino",
+          "pos": "LW",
+          "age": 25,
+          "rating": 89,
+          "potential": 94,
+          "cap_hit": 3.9
+        },
+        {
+          "name": "Wyatt Castellan",
+          "pos": "C",
+          "age": 29,
+          "rating": 85,
+          "potential": 86,
+          "cap_hit": 5.4
+        },
+        {
+          "name": "Hugo Marchetti",
+          "pos": "C",
+          "age": 39,
+          "rating": 75,
+          "potential": 75,
+          "cap_hit": 1.4
+        },
+        {
+          "name": "Emil Radley",
+          "pos": "RW",
+          "age": 29,
+          "rating": 91,
+          "potential": 92,
+          "cap_hit": 6.6
+        },
+        {
+          "name": "Xavier Lindqvist",
+          "pos": "D",
+          "age": 34,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 4.7
+        },
+        {
+          "name": "Aaron Lindgren",
+          "pos": "D",
+          "age": 29,
+          "rating": 84,
+          "potential": 85,
+          "cap_hit": 4.9
+        },
+        {
+          "name": "Emil Harwood",
+          "pos": "D",
+          "age": 27,
+          "rating": 94,
+          "potential": 96,
+          "cap_hit": 6.8
+        }
+      ],
+      "gm_persona": "cap_strapped"
+    },
+    "Brinewood": {
+      "picks": [
+        "Brinewood 2027 1st",
+        "Brinewood 2027 2nd",
+        "Brinewood 2027 3rd",
+        "Brinewood 2027 4th",
+        "Brinewood 2027 5th",
+        "Brinewood 2027 6th",
+        "Brinewood 2027 7th",
+        "Brinewood 2028 1st",
+        "Brinewood 2028 2nd",
+        "Brinewood 2028 3rd",
+        "Brinewood 2028 4th",
+        "Brinewood 2028 5th",
+        "Brinewood 2028 6th",
+        "Brinewood 2028 7th",
+        "Brinewood 2029 1st",
+        "Brinewood 2029 2nd",
+        "Brinewood 2029 3rd",
+        "Brinewood 2029 4th",
+        "Brinewood 2029 5th",
+        "Brinewood 2029 6th",
+        "Brinewood 2029 7th",
+        "Brinewood 2030 1st",
+        "Brinewood 2030 2nd",
+        "Brinewood 2030 3rd",
+        "Brinewood 2030 4th",
+        "Brinewood 2030 5th",
+        "Brinewood 2030 6th",
+        "Brinewood 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Milo Osgood",
+          "pos": "RW",
+          "age": 32,
+          "rating": 77,
+          "potential": 77,
+          "cap_hit": 3.9
+        },
+        {
+          "name": "Bastian Tverdal",
+          "pos": "D",
+          "age": 28,
+          "rating": 88,
+          "potential": 89,
+          "cap_hit": 6.0
+        },
+        {
+          "name": "Kieran Pruitt",
+          "pos": "C",
+          "age": 24,
+          "rating": 91,
+          "potential": 95,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Soren Eastman",
+          "pos": "C",
+          "age": 20,
+          "rating": 79,
+          "potential": 89,
+          "cap_hit": 2.0
+        },
+        {
+          "name": "Bastian Harwood",
+          "pos": "G",
+          "age": 21,
+          "rating": 81,
+          "potential": 93,
+          "cap_hit": 2.1
+        },
+        {
+          "name": "Tobias Novak",
+          "pos": "LW",
+          "age": 29,
+          "rating": 88,
+          "potential": 89,
+          "cap_hit": 6.1
+        },
+        {
+          "name": "Ivo Grafton",
+          "pos": "D",
+          "age": 34,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 2.5
+        },
+        {
+          "name": "Felix Okonkwo",
+          "pos": "D",
+          "age": 28,
+          "rating": 80,
+          "potential": 81,
+          "cap_hit": 3.6
+        }
+      ],
+      "gm_persona": "analytics"
+    },
+    "Umberlake": {
+      "picks": [
+        "Umberlake 2027 1st",
+        "Umberlake 2027 2nd",
+        "Umberlake 2027 3rd",
+        "Umberlake 2027 4th",
+        "Umberlake 2027 5th",
+        "Umberlake 2027 6th",
+        "Umberlake 2027 7th",
+        "Umberlake 2028 1st",
+        "Umberlake 2028 2nd",
+        "Umberlake 2028 3rd",
+        "Umberlake 2028 4th",
+        "Umberlake 2028 5th",
+        "Umberlake 2028 6th",
+        "Umberlake 2028 7th",
+        "Umberlake 2029 1st",
+        "Umberlake 2029 2nd",
+        "Umberlake 2029 3rd",
+        "Umberlake 2029 4th",
+        "Umberlake 2029 5th",
+        "Umberlake 2029 6th",
+        "Umberlake 2029 7th",
+        "Umberlake 2030 1st",
+        "Umberlake 2030 2nd",
+        "Umberlake 2030 3rd",
+        "Umberlake 2030 4th",
+        "Umberlake 2030 5th",
+        "Umberlake 2030 6th",
+        "Umberlake 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Viktor Underhill",
+          "pos": "C",
+          "age": 23,
+          "rating": 78,
+          "potential": 84,
+          "cap_hit": 4.2
+        },
+        {
+          "name": "Joaquin Carrow",
+          "pos": "D",
+          "age": 25,
+          "rating": 88,
+          "potential": 92,
+          "cap_hit": 4.0
+        },
+        {
+          "name": "Aaron Jovanovic",
+          "pos": "D",
+          "age": 22,
+          "rating": 72,
+          "potential": 78,
+          "cap_hit": 3.1
+        },
+        {
+          "name": "Nolan Radley",
+          "pos": "RW",
+          "age": 20,
+          "rating": 72,
+          "potential": 81,
+          "cap_hit": 1.6
+        },
+        {
+          "name": "Milo Pruitt",
+          "pos": "D",
+          "age": 26,
+          "rating": 92,
+          "potential": 93,
+          "cap_hit": 7.1
+        },
+        {
+          "name": "Hugo Eastman",
+          "pos": "C",
+          "age": 26,
+          "rating": 93,
+          "potential": 95,
+          "cap_hit": 7.3
+        },
+        {
+          "name": "Emil Farrow",
+          "pos": "LW",
+          "age": 31,
+          "rating": 82,
+          "potential": 82,
+          "cap_hit": 5.8
+        },
+        {
+          "name": "Rhys Brennan",
+          "pos": "G",
+          "age": 21,
+          "rating": 76,
+          "potential": 86,
+          "cap_hit": 1.6
+        }
+      ],
+      "gm_persona": "rebuilder"
+    },
+    "Graywick": {
+      "picks": [
+        "Graywick 2027 1st",
+        "Graywick 2027 2nd",
+        "Graywick 2027 3rd",
+        "Graywick 2027 4th",
+        "Graywick 2027 5th",
+        "Graywick 2027 6th",
+        "Graywick 2027 7th",
+        "Graywick 2028 1st",
+        "Graywick 2028 2nd",
+        "Graywick 2028 3rd",
+        "Graywick 2028 4th",
+        "Graywick 2028 5th",
+        "Graywick 2028 6th",
+        "Graywick 2028 7th",
+        "Graywick 2029 1st",
+        "Graywick 2029 2nd",
+        "Graywick 2029 3rd",
+        "Graywick 2029 4th",
+        "Graywick 2029 5th",
+        "Graywick 2029 6th",
+        "Graywick 2029 7th",
+        "Graywick 2030 1st",
+        "Graywick 2030 2nd",
+        "Graywick 2030 3rd",
+        "Graywick 2030 4th",
+        "Graywick 2030 5th",
+        "Graywick 2030 6th",
+        "Graywick 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Ivo Zeller",
+          "pos": "D",
+          "age": 34,
+          "rating": 80,
+          "potential": 80,
+          "cap_hit": 1.0
+        },
+        {
+          "name": "Aldo Carrow",
+          "pos": "RW",
+          "age": 26,
+          "rating": 97,
+          "potential": 99,
+          "cap_hit": 8.3
+        },
+        {
+          "name": "Jasper Grafton",
+          "pos": "D",
+          "age": 27,
+          "rating": 90,
+          "potential": 93,
+          "cap_hit": 6.9
+        },
+        {
+          "name": "Cormac Galloway",
+          "pos": "G",
+          "age": 36,
+          "rating": 70,
+          "potential": 70,
+          "cap_hit": 3.6
+        },
+        {
+          "name": "Quinn Vasquez",
+          "pos": "D",
+          "age": 27,
+          "rating": 94,
+          "potential": 96,
+          "cap_hit": 7.5
+        },
+        {
+          "name": "Yusuf Underhill",
+          "pos": "C",
+          "age": 33,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 5.1
+        },
+        {
+          "name": "Felix Castellan",
+          "pos": "LW",
+          "age": 33,
+          "rating": 72,
+          "potential": 72,
+          "cap_hit": 2.8
+        },
+        {
+          "name": "Xavier Castellan",
+          "pos": "C",
+          "age": 35,
+          "rating": 71,
+          "potential": 71,
+          "cap_hit": 3.0
+        }
+      ],
+      "gm_persona": "contender"
+    },
+    "Ironvale": {
+      "picks": [
+        "Ironvale 2027 1st",
+        "Ironvale 2027 2nd",
+        "Ironvale 2027 3rd",
+        "Ironvale 2027 4th",
+        "Ironvale 2027 5th",
+        "Ironvale 2027 6th",
+        "Ironvale 2027 7th",
+        "Ironvale 2028 1st",
+        "Ironvale 2028 2nd",
+        "Ironvale 2028 3rd",
+        "Ironvale 2028 4th",
+        "Ironvale 2028 5th",
+        "Ironvale 2028 6th",
+        "Ironvale 2028 7th",
+        "Ironvale 2029 1st",
+        "Ironvale 2029 2nd",
+        "Ironvale 2029 3rd",
+        "Ironvale 2029 4th",
+        "Ironvale 2029 5th",
+        "Ironvale 2029 6th",
+        "Ironvale 2029 7th",
+        "Ironvale 2030 1st",
+        "Ironvale 2030 2nd",
+        "Ironvale 2030 3rd",
+        "Ironvale 2030 4th",
+        "Ironvale 2030 5th",
+        "Ironvale 2030 6th",
+        "Ironvale 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Aaron Eastman",
+          "pos": "C",
+          "age": 23,
+          "rating": 79,
+          "potential": 86,
+          "cap_hit": 3.3
+        },
+        {
+          "name": "Bastian Quintero",
+          "pos": "RW",
+          "age": 39,
+          "rating": 71,
+          "potential": 71,
+          "cap_hit": 7.6
+        },
+        {
+          "name": "Kai Whitlock",
+          "pos": "G",
+          "age": 26,
+          "rating": 83,
+          "potential": 85,
+          "cap_hit": 4.1
+        },
+        {
+          "name": "Dawson Novak",
+          "pos": "LW",
+          "age": 32,
+          "rating": 76,
+          "potential": 76,
+          "cap_hit": 3.3
+        },
+        {
+          "name": "Mason Osgood",
+          "pos": "D",
+          "age": 32,
+          "rating": 82,
+          "potential": 82,
+          "cap_hit": 4.3
+        },
+        {
+          "name": "Caleb Tverdal",
+          "pos": "C",
+          "age": 29,
+          "rating": 94,
+          "potential": 95,
+          "cap_hit": 6.1
+        },
+        {
+          "name": "Aldo Lindqvist",
+          "pos": "D",
+          "age": 30,
+          "rating": 88,
+          "potential": 88,
+          "cap_hit": 5.7
+        },
+        {
+          "name": "Emil Sorrentino",
+          "pos": "D",
+          "age": 28,
+          "rating": 91,
+          "potential": 91,
+          "cap_hit": 5.4
+        }
+      ],
+      "gm_persona": "egomaniac"
+    },
+    "Fallowmere": {
+      "picks": [
+        "Fallowmere 2027 1st",
+        "Fallowmere 2027 2nd",
+        "Fallowmere 2027 3rd",
+        "Fallowmere 2027 4th",
+        "Fallowmere 2027 5th",
+        "Fallowmere 2027 6th",
+        "Fallowmere 2027 7th",
+        "Fallowmere 2028 1st",
+        "Fallowmere 2028 2nd",
+        "Fallowmere 2028 3rd",
+        "Fallowmere 2028 4th",
+        "Fallowmere 2028 5th",
+        "Fallowmere 2028 6th",
+        "Fallowmere 2028 7th",
+        "Fallowmere 2029 1st",
+        "Fallowmere 2029 2nd",
+        "Fallowmere 2029 3rd",
+        "Fallowmere 2029 4th",
+        "Fallowmere 2029 5th",
+        "Fallowmere 2029 6th",
+        "Fallowmere 2029 7th",
+        "Fallowmere 2030 1st",
+        "Fallowmere 2030 2nd",
+        "Fallowmere 2030 3rd",
+        "Fallowmere 2030 4th",
+        "Fallowmere 2030 5th",
+        "Fallowmere 2030 6th",
+        "Fallowmere 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Dante Yamamoto",
+          "pos": "D",
+          "age": 33,
+          "rating": 90,
+          "potential": 90,
+          "cap_hit": 7.0
+        },
+        {
+          "name": "Joaquin Underhill",
+          "pos": "D",
+          "age": 32,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 6.2
+        },
+        {
+          "name": "Aldo Harwood",
+          "pos": "C",
+          "age": 36,
+          "rating": 76,
+          "potential": 76,
+          "cap_hit": 3.8
+        },
+        {
+          "name": "Pierre Jarrett",
+          "pos": "RW",
+          "age": 28,
+          "rating": 96,
+          "potential": 97,
+          "cap_hit": 7.0
+        },
+        {
+          "name": "Aldo Radley",
+          "pos": "D",
+          "age": 29,
+          "rating": 89,
+          "potential": 90,
+          "cap_hit": 5.5
+        },
+        {
+          "name": "Xavier Jovanovic",
+          "pos": "G",
+          "age": 22,
+          "rating": 77,
+          "potential": 83,
+          "cap_hit": 3.5
+        },
+        {
+          "name": "Brody Draven",
+          "pos": "LW",
+          "age": 37,
+          "rating": 70,
+          "potential": 70,
+          "cap_hit": 2.5
+        },
+        {
+          "name": "Oscar Vasquez",
+          "pos": "C",
+          "age": 31,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 4.3
+        }
+      ],
+      "gm_persona": "balanced"
+    },
+    "Queensmere": {
+      "picks": [
+        "Queensmere 2027 1st",
+        "Queensmere 2027 2nd",
+        "Queensmere 2027 3rd",
+        "Queensmere 2027 4th",
+        "Queensmere 2027 5th",
+        "Queensmere 2027 6th",
+        "Queensmere 2027 7th",
+        "Queensmere 2028 1st",
+        "Queensmere 2028 2nd",
+        "Queensmere 2028 3rd",
+        "Queensmere 2028 4th",
+        "Queensmere 2028 5th",
+        "Queensmere 2028 6th",
+        "Queensmere 2028 7th",
+        "Queensmere 2029 1st",
+        "Queensmere 2029 2nd",
+        "Queensmere 2029 3rd",
+        "Queensmere 2029 4th",
+        "Queensmere 2029 5th",
+        "Queensmere 2029 6th",
+        "Queensmere 2029 7th",
+        "Queensmere 2030 1st",
+        "Queensmere 2030 2nd",
+        "Queensmere 2030 3rd",
+        "Queensmere 2030 4th",
+        "Queensmere 2030 5th",
+        "Queensmere 2030 6th",
+        "Queensmere 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Pierre Moreau",
+          "pos": "D",
+          "age": 25,
+          "rating": 87,
+          "potential": 92,
+          "cap_hit": 3.8
+        },
+        {
+          "name": "Elias Farrow",
+          "pos": "D",
+          "age": 25,
+          "rating": 85,
+          "potential": 88,
+          "cap_hit": 3.7
+        },
+        {
+          "name": "Caleb Iverson",
+          "pos": "C",
+          "age": 26,
+          "rating": 87,
+          "potential": 88,
+          "cap_hit": 5.6
+        },
+        {
+          "name": "Cormac Esterly",
+          "pos": "RW",
+          "age": 29,
+          "rating": 84,
+          "potential": 85,
+          "cap_hit": 5.0
+        },
+        {
+          "name": "Yusuf Novak",
+          "pos": "G",
+          "age": 32,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 6.2
+        },
+        {
+          "name": "Joaquin Nilsen",
+          "pos": "C",
+          "age": 27,
+          "rating": 85,
+          "potential": 86,
+          "cap_hit": 5.5
+        },
+        {
+          "name": "Uri Castellan",
+          "pos": "LW",
+          "age": 25,
+          "rating": 87,
+          "potential": 92,
+          "cap_hit": 3.7
+        },
+        {
+          "name": "Isaiah Kessler",
+          "pos": "D",
+          "age": 26,
+          "rating": 92,
+          "potential": 94,
+          "cap_hit": 6.5
+        }
+      ],
+      "gm_persona": "cap_strapped"
+    },
+    "Vaelstrom": {
+      "picks": [
+        "Vaelstrom 2027 1st",
+        "Vaelstrom 2027 2nd",
+        "Vaelstrom 2027 3rd",
+        "Vaelstrom 2027 4th",
+        "Vaelstrom 2027 5th",
+        "Vaelstrom 2027 6th",
+        "Vaelstrom 2027 7th",
+        "Vaelstrom 2028 1st",
+        "Vaelstrom 2028 2nd",
+        "Vaelstrom 2028 3rd",
+        "Vaelstrom 2028 4th",
+        "Vaelstrom 2028 5th",
+        "Vaelstrom 2028 6th",
+        "Vaelstrom 2028 7th",
+        "Vaelstrom 2029 1st",
+        "Vaelstrom 2029 2nd",
+        "Vaelstrom 2029 3rd",
+        "Vaelstrom 2029 4th",
+        "Vaelstrom 2029 5th",
+        "Vaelstrom 2029 6th",
+        "Vaelstrom 2029 7th",
+        "Vaelstrom 2030 1st",
+        "Vaelstrom 2030 2nd",
+        "Vaelstrom 2030 3rd",
+        "Vaelstrom 2030 4th",
+        "Vaelstrom 2030 5th",
+        "Vaelstrom 2030 6th",
+        "Vaelstrom 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Jasper Farrow",
+          "pos": "D",
+          "age": 29,
+          "rating": 91,
+          "potential": 92,
+          "cap_hit": 5.8
+        },
+        {
+          "name": "Oscar Castellan",
+          "pos": "RW",
+          "age": 24,
+          "rating": 91,
+          "potential": 95,
+          "cap_hit": 4.3
+        },
+        {
+          "name": "Rhys Bellamy",
+          "pos": "D",
+          "age": 34,
+          "rating": 90,
+          "potential": 90,
+          "cap_hit": 2.9
+        },
+        {
+          "name": "Brody Fenwick",
+          "pos": "D",
+          "age": 22,
+          "rating": 73,
+          "potential": 78,
+          "cap_hit": 3.0
+        },
+        {
+          "name": "Uri Lindgren",
+          "pos": "C",
+          "age": 31,
+          "rating": 85,
+          "potential": 85,
+          "cap_hit": 5.6
+        },
+        {
+          "name": "Milo Dubois",
+          "pos": "LW",
+          "age": 24,
+          "rating": 83,
+          "potential": 85,
+          "cap_hit": 3.1
+        },
+        {
+          "name": "Leif Grafton",
+          "pos": "C",
+          "age": 25,
+          "rating": 90,
+          "potential": 95,
+          "cap_hit": 3.8
+        },
+        {
+          "name": "Isaiah Quintero",
+          "pos": "G",
+          "age": 26,
+          "rating": 81,
+          "potential": 83,
+          "cap_hit": 4.2
+        }
+      ],
+      "gm_persona": "analytics"
+    },
+    "Oakshade": {
+      "picks": [
+        "Oakshade 2027 1st",
+        "Oakshade 2027 2nd",
+        "Oakshade 2027 3rd",
+        "Oakshade 2027 4th",
+        "Oakshade 2027 5th",
+        "Oakshade 2027 6th",
+        "Oakshade 2027 7th",
+        "Oakshade 2028 1st",
+        "Oakshade 2028 2nd",
+        "Oakshade 2028 3rd",
+        "Oakshade 2028 4th",
+        "Oakshade 2028 5th",
+        "Oakshade 2028 6th",
+        "Oakshade 2028 7th",
+        "Oakshade 2029 1st",
+        "Oakshade 2029 2nd",
+        "Oakshade 2029 3rd",
+        "Oakshade 2029 4th",
+        "Oakshade 2029 5th",
+        "Oakshade 2029 6th",
+        "Oakshade 2029 7th",
+        "Oakshade 2030 1st",
+        "Oakshade 2030 2nd",
+        "Oakshade 2030 3rd",
+        "Oakshade 2030 4th",
+        "Oakshade 2030 5th",
+        "Oakshade 2030 6th",
+        "Oakshade 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Zane Carrow",
+          "pos": "RW",
+          "age": 23,
+          "rating": 77,
+          "potential": 84,
+          "cap_hit": 4.0
+        },
+        {
+          "name": "Aldo Sorrentino",
+          "pos": "D",
+          "age": 23,
+          "rating": 81,
+          "potential": 89,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Zane Iverson",
+          "pos": "LW",
+          "age": 20,
+          "rating": 79,
+          "potential": 89,
+          "cap_hit": 1.0
+        },
+        {
+          "name": "Wyatt Whitlock",
+          "pos": "D",
+          "age": 19,
+          "rating": 68,
+          "potential": 83,
+          "cap_hit": 2.5
+        },
+        {
+          "name": "Milo Jarrett",
+          "pos": "C",
+          "age": 29,
+          "rating": 94,
+          "potential": 94,
+          "cap_hit": 7.7
+        },
+        {
+          "name": "Kai Moreau",
+          "pos": "G",
+          "age": 29,
+          "rating": 78,
+          "potential": 78,
+          "cap_hit": 4.1
+        },
+        {
+          "name": "Tobias Radley",
+          "pos": "D",
+          "age": 22,
+          "rating": 84,
+          "potential": 93,
+          "cap_hit": 5.3
+        },
+        {
+          "name": "Soren Esterly",
+          "pos": "C",
+          "age": 26,
+          "rating": 87,
+          "potential": 88,
+          "cap_hit": 6.1
+        }
+      ],
+      "gm_persona": "rebuilder"
+    },
+    "Kestrel": {
+      "picks": [
+        "Kestrel 2027 1st",
+        "Kestrel 2027 2nd",
+        "Kestrel 2027 3rd",
+        "Kestrel 2027 4th",
+        "Kestrel 2027 5th",
+        "Kestrel 2027 6th",
+        "Kestrel 2027 7th",
+        "Kestrel 2028 1st",
+        "Kestrel 2028 2nd",
+        "Kestrel 2028 3rd",
+        "Kestrel 2028 4th",
+        "Kestrel 2028 5th",
+        "Kestrel 2028 6th",
+        "Kestrel 2028 7th",
+        "Kestrel 2029 1st",
+        "Kestrel 2029 2nd",
+        "Kestrel 2029 3rd",
+        "Kestrel 2029 4th",
+        "Kestrel 2029 5th",
+        "Kestrel 2029 6th",
+        "Kestrel 2029 7th",
+        "Kestrel 2030 1st",
+        "Kestrel 2030 2nd",
+        "Kestrel 2030 3rd",
+        "Kestrel 2030 4th",
+        "Kestrel 2030 5th",
+        "Kestrel 2030 6th",
+        "Kestrel 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Dawson Dubois",
+          "pos": "D",
+          "age": 28,
+          "rating": 89,
+          "potential": 90,
+          "cap_hit": 5.8
+        },
+        {
+          "name": "Niko Kowalczyk",
+          "pos": "G",
+          "age": 22,
+          "rating": 77,
+          "potential": 83,
+          "cap_hit": 3.8
+        },
+        {
+          "name": "Viktor Esterly",
+          "pos": "RW",
+          "age": 26,
+          "rating": 83,
+          "potential": 84,
+          "cap_hit": 4.7
+        },
+        {
+          "name": "Viktor Fenwick",
+          "pos": "D",
+          "age": 28,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 5.4
+        },
+        {
+          "name": "Felix Tverdal",
+          "pos": "C",
+          "age": 31,
+          "rating": 88,
+          "potential": 88,
+          "cap_hit": 6.8
+        },
+        {
+          "name": "Henrik Fenwick",
+          "pos": "LW",
+          "age": 29,
+          "rating": 88,
+          "potential": 88,
+          "cap_hit": 5.5
+        },
+        {
+          "name": "Viktor Grafton",
+          "pos": "C",
+          "age": 33,
+          "rating": 84,
+          "potential": 84,
+          "cap_hit": 5.5
+        },
+        {
+          "name": "Ivo Iverson",
+          "pos": "D",
+          "age": 25,
+          "rating": 78,
+          "potential": 79,
+          "cap_hit": 2.5
+        }
+      ],
+      "gm_persona": "contender"
+    },
+    "Dunridge": {
+      "picks": [
+        "Dunridge 2027 1st",
+        "Dunridge 2027 2nd",
+        "Dunridge 2027 3rd",
+        "Dunridge 2027 4th",
+        "Dunridge 2027 5th",
+        "Dunridge 2027 6th",
+        "Dunridge 2027 7th",
+        "Dunridge 2028 1st",
+        "Dunridge 2028 2nd",
+        "Dunridge 2028 3rd",
+        "Dunridge 2028 4th",
+        "Dunridge 2028 5th",
+        "Dunridge 2028 6th",
+        "Dunridge 2028 7th",
+        "Dunridge 2029 1st",
+        "Dunridge 2029 2nd",
+        "Dunridge 2029 3rd",
+        "Dunridge 2029 4th",
+        "Dunridge 2029 5th",
+        "Dunridge 2029 6th",
+        "Dunridge 2029 7th",
+        "Dunridge 2030 1st",
+        "Dunridge 2030 2nd",
+        "Dunridge 2030 3rd",
+        "Dunridge 2030 4th",
+        "Dunridge 2030 5th",
+        "Dunridge 2030 6th",
+        "Dunridge 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Pierre Dubois",
+          "pos": "RW",
+          "age": 21,
+          "rating": 81,
+          "potential": 93,
+          "cap_hit": 1.5
+        },
+        {
+          "name": "Cormac Eastman",
+          "pos": "D",
+          "age": 33,
+          "rating": 78,
+          "potential": 78,
+          "cap_hit": 4.2
+        },
+        {
+          "name": "Milo Ivarsson",
+          "pos": "LW",
+          "age": 33,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 5.8
+        },
+        {
+          "name": "Henrik Harwood",
+          "pos": "D",
+          "age": 30,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 5.1
+        },
+        {
+          "name": "Oscar Dubois",
+          "pos": "C",
+          "age": 25,
+          "rating": 89,
+          "potential": 94,
+          "cap_hit": 4.0
+        },
+        {
+          "name": "Felix Yamamoto",
+          "pos": "D",
+          "age": 35,
+          "rating": 75,
+          "potential": 75,
+          "cap_hit": 7.2
+        },
+        {
+          "name": "Isaiah Carrow",
+          "pos": "C",
+          "age": 26,
+          "rating": 95,
+          "potential": 97,
+          "cap_hit": 7.2
+        },
+        {
+          "name": "Aaron Fenwick",
+          "pos": "G",
+          "age": 27,
+          "rating": 86,
+          "potential": 87,
+          "cap_hit": 5.0
+        }
+      ],
+      "gm_persona": "egomaniac"
+    },
+    "Ashford": {
+      "picks": [
+        "Ashford 2027 1st",
+        "Ashford 2027 2nd",
+        "Ashford 2027 3rd",
+        "Ashford 2027 4th",
+        "Ashford 2027 5th",
+        "Ashford 2027 6th",
+        "Ashford 2027 7th",
+        "Ashford 2028 1st",
+        "Ashford 2028 2nd",
+        "Ashford 2028 3rd",
+        "Ashford 2028 4th",
+        "Ashford 2028 5th",
+        "Ashford 2028 6th",
+        "Ashford 2028 7th",
+        "Ashford 2029 1st",
+        "Ashford 2029 2nd",
+        "Ashford 2029 3rd",
+        "Ashford 2029 4th",
+        "Ashford 2029 5th",
+        "Ashford 2029 6th",
+        "Ashford 2029 7th",
+        "Ashford 2030 1st",
+        "Ashford 2030 2nd",
+        "Ashford 2030 3rd",
+        "Ashford 2030 4th",
+        "Ashford 2030 5th",
+        "Ashford 2030 6th",
+        "Ashford 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Finn Novak",
+          "pos": "LW",
+          "age": 20,
+          "rating": 69,
+          "potential": 76,
+          "cap_hit": 1.3
+        },
+        {
+          "name": "Niko Whitlock",
+          "pos": "C",
+          "age": 29,
+          "rating": 92,
+          "potential": 93,
+          "cap_hit": 7.4
+        },
+        {
+          "name": "Ivo Holloway",
+          "pos": "RW",
+          "age": 23,
+          "rating": 74,
+          "potential": 80,
+          "cap_hit": 3.4
+        },
+        {
+          "name": "Xavier Quintero",
+          "pos": "D",
+          "age": 34,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 1.3
+        },
+        {
+          "name": "Leif Vasquez",
+          "pos": "C",
+          "age": 32,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 6.3
+        },
+        {
+          "name": "Emil Lindqvist",
+          "pos": "D",
+          "age": 22,
+          "rating": 81,
+          "potential": 88,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Mason Carrow",
+          "pos": "D",
+          "age": 30,
+          "rating": 90,
+          "potential": 90,
+          "cap_hit": 8.1
+        },
+        {
+          "name": "Mason Sorrentino",
+          "pos": "G",
+          "age": 26,
+          "rating": 86,
+          "potential": 88,
+          "cap_hit": 6.0
+        }
+      ],
+      "gm_persona": "balanced"
+    },
+    "Thornbury": {
+      "picks": [
+        "Thornbury 2027 1st",
+        "Thornbury 2027 2nd",
+        "Thornbury 2027 3rd",
+        "Thornbury 2027 4th",
+        "Thornbury 2027 5th",
+        "Thornbury 2027 6th",
+        "Thornbury 2027 7th",
+        "Thornbury 2028 1st",
+        "Thornbury 2028 2nd",
+        "Thornbury 2028 3rd",
+        "Thornbury 2028 4th",
+        "Thornbury 2028 5th",
+        "Thornbury 2028 6th",
+        "Thornbury 2028 7th",
+        "Thornbury 2029 1st",
+        "Thornbury 2029 2nd",
+        "Thornbury 2029 3rd",
+        "Thornbury 2029 4th",
+        "Thornbury 2029 5th",
+        "Thornbury 2029 6th",
+        "Thornbury 2029 7th",
+        "Thornbury 2030 1st",
+        "Thornbury 2030 2nd",
+        "Thornbury 2030 3rd",
+        "Thornbury 2030 4th",
+        "Thornbury 2030 5th",
+        "Thornbury 2030 6th",
+        "Thornbury 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Finn Grafton",
+          "pos": "D",
+          "age": 27,
+          "rating": 91,
+          "potential": 92,
+          "cap_hit": 6.8
+        },
+        {
+          "name": "Lucas Jovanovic",
+          "pos": "D",
+          "age": 28,
+          "rating": 85,
+          "potential": 86,
+          "cap_hit": 5.1
+        },
+        {
+          "name": "Bastian Kowalczyk",
+          "pos": "RW",
+          "age": 24,
+          "rating": 83,
+          "potential": 86,
+          "cap_hit": 3.6
+        },
+        {
+          "name": "Dawson Esterly",
+          "pos": "C",
+          "age": 32,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 6.0
+        },
+        {
+          "name": "Jasper Novak",
+          "pos": "D",
+          "age": 33,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 5.3
+        },
+        {
+          "name": "Cormac Yamamoto",
+          "pos": "G",
+          "age": 33,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 6.8
+        },
+        {
+          "name": "Pierre Harwood",
+          "pos": "LW",
+          "age": 24,
+          "rating": 89,
+          "potential": 93,
+          "cap_hit": 4.6
+        },
+        {
+          "name": "Cormac Nilsen",
+          "pos": "C",
+          "age": 21,
+          "rating": 77,
+          "potential": 88,
+          "cap_hit": 1.7
+        }
+      ],
+      "gm_persona": "cap_strapped"
+    },
+    "Coldharbor": {
+      "picks": [
+        "Coldharbor 2027 1st",
+        "Coldharbor 2027 2nd",
+        "Coldharbor 2027 3rd",
+        "Coldharbor 2027 4th",
+        "Coldharbor 2027 5th",
+        "Coldharbor 2027 6th",
+        "Coldharbor 2027 7th",
+        "Coldharbor 2028 1st",
+        "Coldharbor 2028 2nd",
+        "Coldharbor 2028 3rd",
+        "Coldharbor 2028 4th",
+        "Coldharbor 2028 5th",
+        "Coldharbor 2028 6th",
+        "Coldharbor 2028 7th",
+        "Coldharbor 2029 1st",
+        "Coldharbor 2029 2nd",
+        "Coldharbor 2029 3rd",
+        "Coldharbor 2029 4th",
+        "Coldharbor 2029 5th",
+        "Coldharbor 2029 6th",
+        "Coldharbor 2029 7th",
+        "Coldharbor 2030 1st",
+        "Coldharbor 2030 2nd",
+        "Coldharbor 2030 3rd",
+        "Coldharbor 2030 4th",
+        "Coldharbor 2030 5th",
+        "Coldharbor 2030 6th",
+        "Coldharbor 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Uri Whitlock",
+          "pos": "RW",
+          "age": 29,
+          "rating": 84,
+          "potential": 85,
+          "cap_hit": 4.3
+        },
+        {
+          "name": "Lucas Yamamoto",
+          "pos": "D",
+          "age": 28,
+          "rating": 81,
+          "potential": 81,
+          "cap_hit": 3.8
+        },
+        {
+          "name": "Dante Kessler",
+          "pos": "LW",
+          "age": 24,
+          "rating": 85,
+          "potential": 89,
+          "cap_hit": 3.7
+        },
+        {
+          "name": "Aldo Lindgren",
+          "pos": "G",
+          "age": 20,
+          "rating": 70,
+          "potential": 77,
+          "cap_hit": 0.9
+        },
+        {
+          "name": "Joaquin Moreau",
+          "pos": "D",
+          "age": 22,
+          "rating": 77,
+          "potential": 84,
+          "cap_hit": 3.5
+        },
+        {
+          "name": "Kieran Kowalczyk",
+          "pos": "D",
+          "age": 21,
+          "rating": 82,
+          "potential": 95,
+          "cap_hit": 1.1
+        },
+        {
+          "name": "Felix Quintero",
+          "pos": "C",
+          "age": 29,
+          "rating": 83,
+          "potential": 84,
+          "cap_hit": 5.0
+        },
+        {
+          "name": "Leif Jarrett",
+          "pos": "C",
+          "age": 22,
+          "rating": 73,
+          "potential": 79,
+          "cap_hit": 3.0
+        }
+      ],
+      "gm_persona": "analytics"
+    },
+    "Juniper Bay": {
+      "picks": [
+        "Juniper Bay 2027 1st",
+        "Juniper Bay 2027 2nd",
+        "Juniper Bay 2027 3rd",
+        "Juniper Bay 2027 4th",
+        "Juniper Bay 2027 5th",
+        "Juniper Bay 2027 6th",
+        "Juniper Bay 2027 7th",
+        "Juniper Bay 2028 1st",
+        "Juniper Bay 2028 2nd",
+        "Juniper Bay 2028 3rd",
+        "Juniper Bay 2028 4th",
+        "Juniper Bay 2028 5th",
+        "Juniper Bay 2028 6th",
+        "Juniper Bay 2028 7th",
+        "Juniper Bay 2029 1st",
+        "Juniper Bay 2029 2nd",
+        "Juniper Bay 2029 3rd",
+        "Juniper Bay 2029 4th",
+        "Juniper Bay 2029 5th",
+        "Juniper Bay 2029 6th",
+        "Juniper Bay 2029 7th",
+        "Juniper Bay 2030 1st",
+        "Juniper Bay 2030 2nd",
+        "Juniper Bay 2030 3rd",
+        "Juniper Bay 2030 4th",
+        "Juniper Bay 2030 5th",
+        "Juniper Bay 2030 6th",
+        "Juniper Bay 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Bastian Moreau",
+          "pos": "D",
+          "age": 23,
+          "rating": 72,
+          "potential": 77,
+          "cap_hit": 3.3
+        },
+        {
+          "name": "Yusuf Zeller",
+          "pos": "C",
+          "age": 21,
+          "rating": 81,
+          "potential": 92,
+          "cap_hit": 1.8
+        },
+        {
+          "name": "Ivo Radley",
+          "pos": "C",
+          "age": 27,
+          "rating": 84,
+          "potential": 86,
+          "cap_hit": 5.5
+        },
+        {
+          "name": "Quinn Holloway",
+          "pos": "RW",
+          "age": 26,
+          "rating": 82,
+          "potential": 82,
+          "cap_hit": 4.8
+        },
+        {
+          "name": "Milo Marchetti",
+          "pos": "D",
+          "age": 28,
+          "rating": 94,
+          "potential": 95,
+          "cap_hit": 7.7
+        },
+        {
+          "name": "Tobias Pruitt",
+          "pos": "G",
+          "age": 21,
+          "rating": 79,
+          "potential": 91,
+          "cap_hit": 1.4
+        },
+        {
+          "name": "Isaiah Farrow",
+          "pos": "D",
+          "age": 18,
+          "rating": 67,
+          "potential": 80,
+          "cap_hit": 2.5
+        },
+        {
+          "name": "Ivo Marchetti",
+          "pos": "LW",
+          "age": 31,
+          "rating": 81,
+          "potential": 81,
+          "cap_hit": 5.5
+        }
+      ],
+      "gm_persona": "rebuilder"
+    },
+    "Everfrost": {
+      "picks": [
+        "Everfrost 2027 1st",
+        "Everfrost 2027 2nd",
+        "Everfrost 2027 3rd",
+        "Everfrost 2027 4th",
+        "Everfrost 2027 5th",
+        "Everfrost 2027 6th",
+        "Everfrost 2027 7th",
+        "Everfrost 2028 1st",
+        "Everfrost 2028 2nd",
+        "Everfrost 2028 3rd",
+        "Everfrost 2028 4th",
+        "Everfrost 2028 5th",
+        "Everfrost 2028 6th",
+        "Everfrost 2028 7th",
+        "Everfrost 2029 1st",
+        "Everfrost 2029 2nd",
+        "Everfrost 2029 3rd",
+        "Everfrost 2029 4th",
+        "Everfrost 2029 5th",
+        "Everfrost 2029 6th",
+        "Everfrost 2029 7th",
+        "Everfrost 2030 1st",
+        "Everfrost 2030 2nd",
+        "Everfrost 2030 3rd",
+        "Everfrost 2030 4th",
+        "Everfrost 2030 5th",
+        "Everfrost 2030 6th",
+        "Everfrost 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Gavin Abernathy",
+          "pos": "RW",
+          "age": 32,
+          "rating": 85,
+          "potential": 85,
+          "cap_hit": 6.4
+        },
+        {
+          "name": "Zane Holloway",
+          "pos": "C",
+          "age": 26,
+          "rating": 92,
+          "potential": 95,
+          "cap_hit": 6.7
+        },
+        {
+          "name": "Gideon Ivarsson",
+          "pos": "D",
+          "age": 20,
+          "rating": 74,
+          "potential": 83,
+          "cap_hit": 0.9
+        },
+        {
+          "name": "Gideon Holloway",
+          "pos": "G",
+          "age": 28,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 5.0
+        },
+        {
+          "name": "Hugo Brennan",
+          "pos": "LW",
+          "age": 29,
+          "rating": 94,
+          "potential": 95,
+          "cap_hit": 7.5
+        },
+        {
+          "name": "Leif Lindgren",
+          "pos": "C",
+          "age": 30,
+          "rating": 82,
+          "potential": 82,
+          "cap_hit": 5.4
+        },
+        {
+          "name": "Yusuf Jarrett",
+          "pos": "D",
+          "age": 24,
+          "rating": 86,
+          "potential": 90,
+          "cap_hit": 3.8
+        },
+        {
+          "name": "Nolan Brennan",
+          "pos": "D",
+          "age": 31,
+          "rating": 77,
+          "potential": 77,
+          "cap_hit": 4.2
+        }
+      ],
+      "gm_persona": "contender"
+    },
+    "Westmarch": {
+      "picks": [
+        "Westmarch 2027 1st",
+        "Westmarch 2027 2nd",
+        "Westmarch 2027 3rd",
+        "Westmarch 2027 4th",
+        "Westmarch 2027 5th",
+        "Westmarch 2027 6th",
+        "Westmarch 2027 7th",
+        "Westmarch 2028 1st",
+        "Westmarch 2028 2nd",
+        "Westmarch 2028 3rd",
+        "Westmarch 2028 4th",
+        "Westmarch 2028 5th",
+        "Westmarch 2028 6th",
+        "Westmarch 2028 7th",
+        "Westmarch 2029 1st",
+        "Westmarch 2029 2nd",
+        "Westmarch 2029 3rd",
+        "Westmarch 2029 4th",
+        "Westmarch 2029 5th",
+        "Westmarch 2029 6th",
+        "Westmarch 2029 7th",
+        "Westmarch 2030 1st",
+        "Westmarch 2030 2nd",
+        "Westmarch 2030 3rd",
+        "Westmarch 2030 4th",
+        "Westmarch 2030 5th",
+        "Westmarch 2030 6th",
+        "Westmarch 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Quinn Osgood",
+          "pos": "D",
+          "age": 29,
+          "rating": 86,
+          "potential": 87,
+          "cap_hit": 5.8
+        },
+        {
+          "name": "Soren Nilsen",
+          "pos": "C",
+          "age": 25,
+          "rating": 76,
+          "potential": 78,
+          "cap_hit": 2.2
+        },
+        {
+          "name": "Rhys Sorrentino",
+          "pos": "D",
+          "age": 33,
+          "rating": 75,
+          "potential": 75,
+          "cap_hit": 4.0
+        },
+        {
+          "name": "Felix Whitlock",
+          "pos": "D",
+          "age": 23,
+          "rating": 80,
+          "potential": 87,
+          "cap_hit": 4.4
+        },
+        {
+          "name": "Joaquin Radley",
+          "pos": "G",
+          "age": 37,
+          "rating": 74,
+          "potential": 74,
+          "cap_hit": 7.2
+        },
+        {
+          "name": "Aldo Vasquez",
+          "pos": "C",
+          "age": 21,
+          "rating": 75,
+          "potential": 85,
+          "cap_hit": 1.5
+        },
+        {
+          "name": "Kieran Brennan",
+          "pos": "LW",
+          "age": 30,
+          "rating": 76,
+          "potential": 76,
+          "cap_hit": 4.4
+        },
+        {
+          "name": "Felix Lindgren",
+          "pos": "RW",
+          "age": 33,
+          "rating": 81,
+          "potential": 81,
+          "cap_hit": 5.4
+        }
+      ],
+      "gm_persona": "egomaniac"
+    },
+    "Northfell": {
+      "picks": [
+        "Northfell 2027 1st",
+        "Northfell 2027 2nd",
+        "Northfell 2027 3rd",
+        "Northfell 2027 4th",
+        "Northfell 2027 5th",
+        "Northfell 2027 6th",
+        "Northfell 2027 7th",
+        "Northfell 2028 1st",
+        "Northfell 2028 2nd",
+        "Northfell 2028 3rd",
+        "Northfell 2028 4th",
+        "Northfell 2028 5th",
+        "Northfell 2028 6th",
+        "Northfell 2028 7th",
+        "Northfell 2029 1st",
+        "Northfell 2029 2nd",
+        "Northfell 2029 3rd",
+        "Northfell 2029 4th",
+        "Northfell 2029 5th",
+        "Northfell 2029 6th",
+        "Northfell 2029 7th",
+        "Northfell 2030 1st",
+        "Northfell 2030 2nd",
+        "Northfell 2030 3rd",
+        "Northfell 2030 4th",
+        "Northfell 2030 5th",
+        "Northfell 2030 6th",
+        "Northfell 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Viktor Sorrentino",
+          "pos": "D",
+          "age": 35,
+          "rating": 74,
+          "potential": 74,
+          "cap_hit": 3.1
+        },
+        {
+          "name": "Hugo Vasquez",
+          "pos": "LW",
+          "age": 29,
+          "rating": 87,
+          "potential": 87,
+          "cap_hit": 5.6
+        },
+        {
+          "name": "Mason Lindqvist",
+          "pos": "RW",
+          "age": 23,
+          "rating": 85,
+          "potential": 93,
+          "cap_hit": 5.0
+        },
+        {
+          "name": "Gavin Lindqvist",
+          "pos": "D",
+          "age": 29,
+          "rating": 92,
+          "potential": 92,
+          "cap_hit": 6.3
+        },
+        {
+          "name": "Rhys Vasquez",
+          "pos": "G",
+          "age": 38,
+          "rating": 75,
+          "potential": 75,
+          "cap_hit": 3.1
+        },
+        {
+          "name": "Tobias Kowalczyk",
+          "pos": "C",
+          "age": 29,
+          "rating": 89,
+          "potential": 89,
+          "cap_hit": 5.6
+        },
+        {
+          "name": "Soren Yamamoto",
+          "pos": "C",
+          "age": 28,
+          "rating": 96,
+          "potential": 96,
+          "cap_hit": 7.5
+        },
+        {
+          "name": "Emil Jovanovic",
+          "pos": "D",
+          "age": 25,
+          "rating": 88,
+          "potential": 92,
+          "cap_hit": 3.8
+        }
+      ],
+      "gm_persona": "balanced"
+    },
+    "Emberton": {
+      "picks": [
+        "Emberton 2027 1st",
+        "Emberton 2027 2nd",
+        "Emberton 2027 3rd",
+        "Emberton 2027 4th",
+        "Emberton 2027 5th",
+        "Emberton 2027 6th",
+        "Emberton 2027 7th",
+        "Emberton 2028 1st",
+        "Emberton 2028 2nd",
+        "Emberton 2028 3rd",
+        "Emberton 2028 4th",
+        "Emberton 2028 5th",
+        "Emberton 2028 6th",
+        "Emberton 2028 7th",
+        "Emberton 2029 1st",
+        "Emberton 2029 2nd",
+        "Emberton 2029 3rd",
+        "Emberton 2029 4th",
+        "Emberton 2029 5th",
+        "Emberton 2029 6th",
+        "Emberton 2029 7th",
+        "Emberton 2030 1st",
+        "Emberton 2030 2nd",
+        "Emberton 2030 3rd",
+        "Emberton 2030 4th",
+        "Emberton 2030 5th",
+        "Emberton 2030 6th",
+        "Emberton 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Gideon Marchetti",
+          "pos": "RW",
+          "age": 26,
+          "rating": 89,
+          "potential": 92,
+          "cap_hit": 7.0
+        },
+        {
+          "name": "Felix Holloway",
+          "pos": "C",
+          "age": 25,
+          "rating": 83,
+          "potential": 86,
+          "cap_hit": 4.0
+        },
+        {
+          "name": "Dante Tverdal",
+          "pos": "D",
+          "age": 24,
+          "rating": 87,
+          "potential": 90,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Ivo Draven",
+          "pos": "G",
+          "age": 33,
+          "rating": 80,
+          "potential": 80,
+          "cap_hit": 6.1
+        },
+        {
+          "name": "Aldo Yamamoto",
+          "pos": "C",
+          "age": 35,
+          "rating": 76,
+          "potential": 76,
+          "cap_hit": 3.2
+        },
+        {
+          "name": "Ivo Ivarsson",
+          "pos": "D",
+          "age": 38,
+          "rating": 75,
+          "potential": 75,
+          "cap_hit": 3.0
+        },
+        {
+          "name": "Oscar Hawkins",
+          "pos": "LW",
+          "age": 32,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 5.4
+        },
+        {
+          "name": "Oscar Pruitt",
+          "pos": "D",
+          "age": 32,
+          "rating": 83,
+          "potential": 83,
+          "cap_hit": 6.8
+        }
+      ],
+      "gm_persona": "cap_strapped"
+    },
+    "Ridgeport": {
+      "picks": [
+        "Ridgeport 2027 1st",
+        "Ridgeport 2027 2nd",
+        "Ridgeport 2027 3rd",
+        "Ridgeport 2027 4th",
+        "Ridgeport 2027 5th",
+        "Ridgeport 2027 6th",
+        "Ridgeport 2027 7th",
+        "Ridgeport 2028 1st",
+        "Ridgeport 2028 2nd",
+        "Ridgeport 2028 3rd",
+        "Ridgeport 2028 4th",
+        "Ridgeport 2028 5th",
+        "Ridgeport 2028 6th",
+        "Ridgeport 2028 7th",
+        "Ridgeport 2029 1st",
+        "Ridgeport 2029 2nd",
+        "Ridgeport 2029 3rd",
+        "Ridgeport 2029 4th",
+        "Ridgeport 2029 5th",
+        "Ridgeport 2029 6th",
+        "Ridgeport 2029 7th",
+        "Ridgeport 2030 1st",
+        "Ridgeport 2030 2nd",
+        "Ridgeport 2030 3rd",
+        "Ridgeport 2030 4th",
+        "Ridgeport 2030 5th",
+        "Ridgeport 2030 6th",
+        "Ridgeport 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Dawson Pruitt",
+          "pos": "D",
+          "age": 23,
+          "rating": 83,
+          "potential": 92,
+          "cap_hit": 3.9
+        },
+        {
+          "name": "Isaiah Holloway",
+          "pos": "G",
+          "age": 33,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 4.2
+        },
+        {
+          "name": "Tobias Jarrett",
+          "pos": "C",
+          "age": 36,
+          "rating": 80,
+          "potential": 80,
+          "cap_hit": 1.2
+        },
+        {
+          "name": "Lucas Castellan",
+          "pos": "C",
+          "age": 39,
+          "rating": 77,
+          "potential": 77,
+          "cap_hit": 1.8
+        },
+        {
+          "name": "Jasper Tverdal",
+          "pos": "LW",
+          "age": 24,
+          "rating": 91,
+          "potential": 95,
+          "cap_hit": 4.6
+        },
+        {
+          "name": "Joaquin Brennan",
+          "pos": "D",
+          "age": 28,
+          "rating": 89,
+          "potential": 89,
+          "cap_hit": 6.2
+        },
+        {
+          "name": "Felix Dubois",
+          "pos": "D",
+          "age": 39,
+          "rating": 77,
+          "potential": 77,
+          "cap_hit": 1.3
+        },
+        {
+          "name": "Milo Novak",
+          "pos": "RW",
+          "age": 30,
+          "rating": 89,
+          "potential": 89,
+          "cap_hit": 6.7
+        }
+      ],
+      "gm_persona": "analytics"
+    },
+    "Stillwater": {
+      "picks": [
+        "Stillwater 2027 1st",
+        "Stillwater 2027 2nd",
+        "Stillwater 2027 3rd",
+        "Stillwater 2027 4th",
+        "Stillwater 2027 5th",
+        "Stillwater 2027 6th",
+        "Stillwater 2027 7th",
+        "Stillwater 2028 1st",
+        "Stillwater 2028 2nd",
+        "Stillwater 2028 3rd",
+        "Stillwater 2028 4th",
+        "Stillwater 2028 5th",
+        "Stillwater 2028 6th",
+        "Stillwater 2028 7th",
+        "Stillwater 2029 1st",
+        "Stillwater 2029 2nd",
+        "Stillwater 2029 3rd",
+        "Stillwater 2029 4th",
+        "Stillwater 2029 5th",
+        "Stillwater 2029 6th",
+        "Stillwater 2029 7th",
+        "Stillwater 2030 1st",
+        "Stillwater 2030 2nd",
+        "Stillwater 2030 3rd",
+        "Stillwater 2030 4th",
+        "Stillwater 2030 5th",
+        "Stillwater 2030 6th",
+        "Stillwater 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Hugo Farrow",
+          "pos": "D",
+          "age": 26,
+          "rating": 88,
+          "potential": 90,
+          "cap_hit": 6.1
+        },
+        {
+          "name": "Ivo Whitlock",
+          "pos": "C",
+          "age": 29,
+          "rating": 84,
+          "potential": 85,
+          "cap_hit": 5.6
+        },
+        {
+          "name": "Uri Nilsen",
+          "pos": "D",
+          "age": 22,
+          "rating": 82,
+          "potential": 89,
+          "cap_hit": 5.1
+        },
+        {
+          "name": "Soren Jarrett",
+          "pos": "C",
+          "age": 23,
+          "rating": 71,
+          "potential": 75,
+          "cap_hit": 3.1
+        },
+        {
+          "name": "Quinn Grafton",
+          "pos": "D",
+          "age": 21,
+          "rating": 76,
+          "potential": 86,
+          "cap_hit": 2.1
+        },
+        {
+          "name": "Dawson Iverson",
+          "pos": "RW",
+          "age": 33,
+          "rating": 84,
+          "potential": 84,
+          "cap_hit": 6.3
+        },
+        {
+          "name": "Niko Farrow",
+          "pos": "LW",
+          "age": 18,
+          "rating": 69,
+          "potential": 84,
+          "cap_hit": 1.6
+        },
+        {
+          "name": "Rhys Jovanovic",
+          "pos": "G",
+          "age": 24,
+          "rating": 87,
+          "potential": 91,
+          "cap_hit": 4.4
+        }
+      ],
+      "gm_persona": "rebuilder"
+    },
+    "Larkmoor": {
+      "picks": [
+        "Larkmoor 2027 1st",
+        "Larkmoor 2027 2nd",
+        "Larkmoor 2027 3rd",
+        "Larkmoor 2027 4th",
+        "Larkmoor 2027 5th",
+        "Larkmoor 2027 6th",
+        "Larkmoor 2027 7th",
+        "Larkmoor 2028 1st",
+        "Larkmoor 2028 2nd",
+        "Larkmoor 2028 3rd",
+        "Larkmoor 2028 4th",
+        "Larkmoor 2028 5th",
+        "Larkmoor 2028 6th",
+        "Larkmoor 2028 7th",
+        "Larkmoor 2029 1st",
+        "Larkmoor 2029 2nd",
+        "Larkmoor 2029 3rd",
+        "Larkmoor 2029 4th",
+        "Larkmoor 2029 5th",
+        "Larkmoor 2029 6th",
+        "Larkmoor 2029 7th",
+        "Larkmoor 2030 1st",
+        "Larkmoor 2030 2nd",
+        "Larkmoor 2030 3rd",
+        "Larkmoor 2030 4th",
+        "Larkmoor 2030 5th",
+        "Larkmoor 2030 6th",
+        "Larkmoor 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Uri Pruitt",
+          "pos": "LW",
+          "age": 33,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 6.7
+        },
+        {
+          "name": "Elias Hawkins",
+          "pos": "C",
+          "age": 25,
+          "rating": 91,
+          "potential": 96,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Pierre Yamamoto",
+          "pos": "D",
+          "age": 28,
+          "rating": 76,
+          "potential": 76,
+          "cap_hit": 3.5
+        },
+        {
+          "name": "Henrik Hawkins",
+          "pos": "D",
+          "age": 27,
+          "rating": 89,
+          "potential": 91,
+          "cap_hit": 6.6
+        },
+        {
+          "name": "Joaquin Jarrett",
+          "pos": "C",
+          "age": 34,
+          "rating": 85,
+          "potential": 85,
+          "cap_hit": 5.9
+        },
+        {
+          "name": "Gideon Grafton",
+          "pos": "G",
+          "age": 28,
+          "rating": 81,
+          "potential": 81,
+          "cap_hit": 4.4
+        },
+        {
+          "name": "Quinn Kowalczyk",
+          "pos": "RW",
+          "age": 24,
+          "rating": 77,
+          "potential": 79,
+          "cap_hit": 2.5
+        },
+        {
+          "name": "Jasper Jovanovic",
+          "pos": "D",
+          "age": 34,
+          "rating": 88,
+          "potential": 88,
+          "cap_hit": 4.5
+        }
+      ],
+      "gm_persona": "contender"
+    },
+    "Duskwood": {
+      "picks": [
+        "Duskwood 2027 1st",
+        "Duskwood 2027 2nd",
+        "Duskwood 2027 3rd",
+        "Duskwood 2027 4th",
+        "Duskwood 2027 5th",
+        "Duskwood 2027 6th",
+        "Duskwood 2027 7th",
+        "Duskwood 2028 1st",
+        "Duskwood 2028 2nd",
+        "Duskwood 2028 3rd",
+        "Duskwood 2028 4th",
+        "Duskwood 2028 5th",
+        "Duskwood 2028 6th",
+        "Duskwood 2028 7th",
+        "Duskwood 2029 1st",
+        "Duskwood 2029 2nd",
+        "Duskwood 2029 3rd",
+        "Duskwood 2029 4th",
+        "Duskwood 2029 5th",
+        "Duskwood 2029 6th",
+        "Duskwood 2029 7th",
+        "Duskwood 2030 1st",
+        "Duskwood 2030 2nd",
+        "Duskwood 2030 3rd",
+        "Duskwood 2030 4th",
+        "Duskwood 2030 5th",
+        "Duskwood 2030 6th",
+        "Duskwood 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Pierre Esterly",
+          "pos": "G",
+          "age": 29,
+          "rating": 85,
+          "potential": 86,
+          "cap_hit": 5.5
+        },
+        {
+          "name": "Felix Hawkins",
+          "pos": "D",
+          "age": 21,
+          "rating": 80,
+          "potential": 93,
+          "cap_hit": 1.8
+        },
+        {
+          "name": "Cormac Kessler",
+          "pos": "RW",
+          "age": 38,
+          "rating": 77,
+          "potential": 77,
+          "cap_hit": 7.8
+        },
+        {
+          "name": "Uri Zeller",
+          "pos": "D",
+          "age": 27,
+          "rating": 80,
+          "potential": 81,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Kai Iverson",
+          "pos": "C",
+          "age": 19,
+          "rating": 63,
+          "potential": 73,
+          "cap_hit": 2.2
+        },
+        {
+          "name": "Tobias Farrow",
+          "pos": "D",
+          "age": 23,
+          "rating": 76,
+          "potential": 82,
+          "cap_hit": 8.4
+        },
+        {
+          "name": "Mason Eastman",
+          "pos": "LW",
+          "age": 32,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 4.9
+        },
+        {
+          "name": "Tobias Underhill",
+          "pos": "C",
+          "age": 22,
+          "rating": 77,
+          "potential": 83,
+          "cap_hit": 3.7
+        }
+      ],
+      "gm_persona": "egomaniac"
+    },
+    "Blackmoor": {
+      "picks": [
+        "Blackmoor 2027 1st",
+        "Blackmoor 2027 2nd",
+        "Blackmoor 2027 3rd",
+        "Blackmoor 2027 4th",
+        "Blackmoor 2027 5th",
+        "Blackmoor 2027 6th",
+        "Blackmoor 2027 7th",
+        "Blackmoor 2028 1st",
+        "Blackmoor 2028 2nd",
+        "Blackmoor 2028 3rd",
+        "Blackmoor 2028 4th",
+        "Blackmoor 2028 5th",
+        "Blackmoor 2028 6th",
+        "Blackmoor 2028 7th",
+        "Blackmoor 2029 1st",
+        "Blackmoor 2029 2nd",
+        "Blackmoor 2029 3rd",
+        "Blackmoor 2029 4th",
+        "Blackmoor 2029 5th",
+        "Blackmoor 2029 6th",
+        "Blackmoor 2029 7th",
+        "Blackmoor 2030 1st",
+        "Blackmoor 2030 2nd",
+        "Blackmoor 2030 3rd",
+        "Blackmoor 2030 4th",
+        "Blackmoor 2030 5th",
+        "Blackmoor 2030 6th",
+        "Blackmoor 2030 7th"
+      ],
+      "players": [
+        {
+          "name": "Kai Marchetti",
+          "pos": "G",
+          "age": 33,
+          "rating": 78,
+          "potential": 78,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Nolan Dubois",
+          "pos": "C",
+          "age": 28,
+          "rating": 93,
+          "potential": 93,
+          "cap_hit": 7.3
+        },
+        {
+          "name": "Quinn Jarrett",
+          "pos": "C",
+          "age": 30,
+          "rating": 86,
+          "potential": 86,
+          "cap_hit": 6.3
+        },
+        {
+          "name": "Gideon Brennan",
+          "pos": "LW",
+          "age": 33,
+          "rating": 77,
+          "potential": 77,
+          "cap_hit": 4.4
+        },
+        {
+          "name": "Gavin Pruitt",
+          "pos": "D",
+          "age": 26,
+          "rating": 88,
+          "potential": 90,
+          "cap_hit": 5.9
+        },
+        {
+          "name": "Zane Vasquez",
+          "pos": "D",
+          "age": 32,
+          "rating": 78,
+          "potential": 78,
+          "cap_hit": 4.5
+        },
+        {
+          "name": "Kai Okonkwo",
+          "pos": "RW",
+          "age": 38,
+          "rating": 72,
+          "potential": 72,
+          "cap_hit": 2.2
+        },
+        {
+          "name": "Brody Farrow",
+          "pos": "D",
+          "age": 27,
+          "rating": 84,
+          "potential": 85,
+          "cap_hit": 4.9
+        }
+      ],
+      "gm_persona": "balanced"
     }
   }
 }

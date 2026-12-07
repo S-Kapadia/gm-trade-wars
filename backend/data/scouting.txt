@@ -1,32 +1,256 @@
-Marcus Doyle: Still a smart playmaker with soft hands, but his foot speed has eroded with age and his cap hit no longer matches his point totals.
-Theo Brandt: A steady shutdown defenseman with good positioning, though he's a step slower than he was three years ago and carries an injury history.
-Sully Kowalski: A reliable veteran net-front presence, but his secondary scoring has dried up and he's best deployed in a reduced role.
-Jonas Reyes: An explosive young center with elite vision and a motor that never stops; one of the best bargains in the league on his current deal.
-Eli Vance: A dynamic winger with top-end speed and a quickly developing shot; still raw defensively but the offensive upside is obvious.
-Danny Okafor: A dependable third-pairing defenseman who moves the puck cleanly but lacks the physical edge to play higher in the lineup.
-Petr Vasko: A stay-at-home defender who blocks shots and clears the front of the net but offers little in transition.
-Mikael Holt: A workhorse starter who battles well but has shown streaky consistency, occasionally letting in soft goals in bunches.
-Riley Tanaka: The crown jewel of the rebuild, with elite hands and hockey sense scouts compare to a future first-line center.
-Dmitri Volkov: A mobile, two-way defenseman who skates like a forward; the clear centerpiece if Saskatoon ever moves a core piece.
-Owen Beaulieu: A gritty young winger who plays bigger than his size and is still adding polish to his finishing touch.
-Zack Pelletier: A speedy winger with a quick release who needs more consistency away from the puck.
-Soren Kallas: A long-term project defenseman with good size and reach but limited offensive instincts so far.
-Max Ferraro: A reliable puck-mover who has steadily improved each season but isn't quite a top-four lock yet.
-Leon Ashworth: The most NHL-ready piece on the roster, a strong two-way center who could help a contender right now.
-Casey Nordahl: An athletic young goaltender with promising reflexes but still inconsistent reading plays through traffic.
-Alexandre Fournier: A true franchise center in his prime, elite on both ends of the ice and the engine of Quebec's contending core.
-Marc-Andre Lemoyne: A powerful scoring winger who still finishes at an elite rate, even if his overall game has lost a step.
-Nikolai Petrov: A dynamic playmaking winger entering his prime, dangerous on the power play and underrated defensively.
-Tomas Hruska: A shutdown defenseman who eats the toughest matchups and rarely makes a mistake in his own zone.
-Jean-Philippe Cote: A steady veteran defender whose game has aged well, though his minutes are being carefully managed.
-Sebastien Roy: An ascending two-way defenseman who has quietly become one of Quebec's most trusted options.
-Remy Gagnon: A grizzled veteran winger kept around for his locker-room presence and penalty-killing reliability.
-Olivier Brassard: An elite starting goaltender who has carried this team through long playoff runs.
-Dex Callahan: Hartford's GM calls him a generational scorer, but the numbers say a solid complementary winger whose cap hit is wildly out of step with his production.
-Blaine Whitfield: Signed as a franchise-altering defenseman, he instead plays like a steady third-pairing piece, a textbook case of an overpay.
-Corey Jarvis: A solid two-way center who quietly does the dirty work that Hartford's bigger names get credit for.
-Travis Nowak: An energetic young winger with a developing scoring touch who could be a trade chip other teams undervalue.
-Guillermo Suarez: A sturdy, unspectacular defenseman who logs tough minutes without much fanfare.
-Nate Birchwood: A steady stay-at-home veteran defenseman nearing the end of his effectiveness.
-Andre Castellano: A promising young winger still searching for consistent minutes in a crowded lineup.
-Victor Hemsworth: A capable starting goaltender overshadowed by his GM's obsession with the skaters in front of him.
+Nolan Esterly: A player entering his prime who finishes well in tight; is close to a finished product already, and is a clear bargain on his current contract.
+Leif Bellamy: A reliable everyday contributor who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Aldo Jovanovic: A seasoned pro who moves the puck cleanly; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Finn Bellamy: A wily old-timer who logs tough defensive minutes; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Isaiah Osgood: A player entering his prime who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Dante Lindqvist: A reliable everyday contributor who drives play through the middle; is close to a finished product already, and is fairly paid for what he brings.
+Aldo Quintero: A player still finding his game who battles well in net; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Caleb Bellamy: A wily old-timer who competes hard along the boards; has settled into what he is at this point in his career, and is carrying a cap hit that's a bit steep for his production.
+Finn Novak: A raw, young talent who finishes well in tight; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Niko Whitlock: A reliable everyday contributor who sets up teammates well; is close to a finished product already, and is fairly paid for what he brings.
+Ivo Holloway: An ascending talent who competes hard along the boards; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Xavier Quintero: A grizzled veteran who defends the front of the net well; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Leif Vasquez: A grizzled veteran who wins key faceoffs; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Emil Lindqvist: An ascending talent who defends the front of the net well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Mason Carrow: A grizzled veteran who defends the front of the net well; has settled into what he is at this point in his career, and is carrying a cap hit that's a bit steep for his production.
+Mason Sorrentino: A reliable everyday contributor who reads shots early; is close to a finished product already, and is fairly paid for what he brings.
+Kai Marchetti: A grizzled veteran who reads shots early; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Nolan Dubois: A reliable everyday contributor who sets up teammates well; is close to a finished product already, and is fairly paid for what he brings.
+Quinn Jarrett: A seasoned pro who sets up teammates well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Gideon Brennan: A grizzled veteran who finishes well in tight; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Gavin Pruitt: A player entering his prime who defends the front of the net well; is close to a finished product already, and is fairly paid for what he brings.
+Zane Vasquez: A wily old-timer who defends the front of the net well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Kai Okonkwo: A grizzled veteran who has a quick release; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Brody Farrow: A player entering his prime who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Milo Osgood: A seasoned pro who has a quick release; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Bastian Tverdal: A reliable everyday contributor who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Kieran Pruitt: A developing young player who sets up teammates well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Soren Eastman: A raw, young talent who sets up teammates well; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Bastian Harwood: A raw, young talent who battles well in net; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Tobias Novak: A player entering his prime who forces turnovers on the forecheck; is close to a finished product already, and is fairly paid for what he brings.
+Ivo Grafton: A seasoned pro who logs tough defensive minutes; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Felix Okonkwo: A reliable everyday contributor who moves the puck cleanly; is close to a finished product already, and is a clear bargain on his current contract.
+Uri Whitlock: A steady, established pro who creates space with speed; is close to a finished product already, and is a clear bargain on his current contract.
+Lucas Yamamoto: A reliable everyday contributor who logs tough defensive minutes; is close to a finished product already, and is a clear bargain on his current contract.
+Dante Kessler: An ascending talent who brings speed off the wing; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Aldo Lindgren: A teenage prospect who battles well in net; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Joaquin Moreau: An ascending talent who defends the front of the net well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Kieran Kowalczyk: A raw, young talent who moves the puck cleanly; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Felix Quintero: A steady, established pro who sets up teammates well; is close to a finished product already, and is fairly paid for what he brings.
+Leif Jarrett: A developing young player who sets up teammates well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Gideon Farrow: A reliable everyday contributor who brings speed off the wing; is close to a finished product already, and is fairly paid for what he brings.
+Tobias Okonkwo: A wily old-timer who sets up teammates well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Elias Eastman: A grizzled veteran who moves the puck cleanly; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Jasper Hawkins: A steady, established pro who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Dante Draven: A seasoned pro who can get hot for stretches; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Milo Underhill: An ascending talent who has a quick release; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Joaquin Dubois: A seasoned pro who moves the puck cleanly; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Pierre Radley: A wily old-timer who wins key faceoffs; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Pierre Dubois: A fresh-faced rookie who has a quick release; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Cormac Eastman: A wily old-timer who defends the front of the net well; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Milo Ivarsson: A wily old-timer who forces turnovers on the forecheck; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Henrik Harwood: A grizzled veteran who logs tough defensive minutes; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Oscar Dubois: An ascending talent who wins key faceoffs; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Felix Yamamoto: A wily old-timer who logs tough defensive minutes; has settled into what he is at this point in his career, and is carrying a cap hit that's a bit steep for his production.
+Isaiah Carrow: A steady, established pro who drives play through the middle; is close to a finished product already, and is fairly paid for what he brings.
+Aaron Fenwick: A reliable everyday contributor who battles well in net; is close to a finished product already, and is fairly paid for what he brings.
+Pierre Esterly: A player entering his prime who battles well in net; is close to a finished product already, and is fairly paid for what he brings.
+Felix Hawkins: A teenage prospect who defends the front of the net well; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Cormac Kessler: A grizzled veteran who creates space with speed; has settled into what he is at this point in his career, and is carrying a cap hit that's a bit steep for his production.
+Uri Zeller: A player entering his prime who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Kai Iverson: A teenage prospect who sets up teammates well; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Tobias Farrow: A player still finding his game who moves the puck cleanly; has a bit more room to grow into his game, and is carrying a cap hit that's a bit steep for his production.
+Mason Eastman: A seasoned pro who forces turnovers on the forecheck; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Tobias Underhill: An ascending talent who drives play through the middle; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Gideon Marchetti: A steady, established pro who has a quick release; is close to a finished product already, and is fairly paid for what he brings.
+Felix Holloway: A player still finding his game who wins key faceoffs; is close to a finished product already, and is a clear bargain on his current contract.
+Dante Tverdal: A developing young player who logs tough defensive minutes; is close to a finished product already, and is a clear bargain on his current contract.
+Ivo Draven: A grizzled veteran who can get hot for stretches; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Aldo Yamamoto: A seasoned pro who wins key faceoffs; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Ivo Ivarsson: A wily old-timer who logs tough defensive minutes; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Oscar Hawkins: A seasoned pro who finishes well in tight; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Oscar Pruitt: A wily old-timer who logs tough defensive minutes; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Gavin Abernathy: A seasoned pro who competes hard along the boards; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Zane Holloway: A steady, established pro who drives play through the middle; is close to a finished product already, and is fairly paid for what he brings.
+Gideon Ivarsson: A teenage prospect who defends the front of the net well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Gideon Holloway: A reliable everyday contributor who battles well in net; is close to a finished product already, and is fairly paid for what he brings.
+Hugo Brennan: A player entering his prime who forces turnovers on the forecheck; is close to a finished product already, and is fairly paid for what he brings.
+Leif Lindgren: A wily old-timer who wins key faceoffs; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Yusuf Jarrett: A player still finding his game who defends the front of the net well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Nolan Brennan: A seasoned pro who defends the front of the net well; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Dante Yamamoto: A seasoned pro who defends the front of the net well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Joaquin Underhill: A grizzled veteran who moves the puck cleanly; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Aldo Harwood: A seasoned pro who wins key faceoffs; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Pierre Jarrett: A player entering his prime who competes hard along the boards; is close to a finished product already, and is fairly paid for what he brings.
+Aldo Radley: A reliable everyday contributor who defends the front of the net well; is close to a finished product already, and is fairly paid for what he brings.
+Xavier Jovanovic: A developing young player who battles well in net; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Brody Draven: A grizzled veteran who forces turnovers on the forecheck; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Oscar Vasquez: A wily old-timer who sets up teammates well; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Ivo Zeller: A wily old-timer who logs tough defensive minutes; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Aldo Carrow: A player entering his prime who creates space with speed; is close to a finished product already, and is carrying a cap hit that's a bit steep for his production.
+Jasper Grafton: A steady, established pro who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Cormac Galloway: A grizzled veteran who battles well in net; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Quinn Vasquez: A steady, established pro who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Yusuf Underhill: A grizzled veteran who wins key faceoffs; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Felix Castellan: A grizzled veteran who brings speed off the wing; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Xavier Castellan: A wily old-timer who wins key faceoffs; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Zane Eastman: A developing young player who sets up teammates well; is close to a finished product already, and is a clear bargain on his current contract.
+Caleb Fenwick: A reliable everyday contributor who moves the puck cleanly; is close to a finished product already, and is carrying a cap hit that's a bit steep for his production.
+Viktor Lindgren: A player entering his prime who finishes well in tight; is close to a finished product already, and is fairly paid for what he brings.
+Kai Farrow: A seasoned pro who defends the front of the net well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Lucas Underhill: A developing young player who defends the front of the net well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Kieran Lindgren: A fresh-faced rookie who has a quick release; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Wyatt Draven: A steady, established pro who reads shots early; is close to a finished product already, and is fairly paid for what he brings.
+Uri Bellamy: A fresh-faced rookie who sets up teammates well; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Elias Carrow: A teenage prospect who can get hot for stretches; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Kai Lindgren: A wily old-timer who defends the front of the net well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Dawson Galloway: A reliable everyday contributor who has a quick release; is close to a finished product already, and is fairly paid for what he brings.
+Elias Dubois: A developing young player who brings speed off the wing; has a bit more room to grow into his game, and is fairly paid for what he brings.
+Felix Pruitt: A grizzled veteran who defends the front of the net well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Joaquin Grafton: A steady, established pro who drives play through the middle; is close to a finished product already, and is carrying a cap hit that's a bit steep for his production.
+Emil Holloway: A reliable everyday contributor who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Milo Esterly: A wily old-timer who wins key faceoffs; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Aaron Eastman: An ascending talent who sets up teammates well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Bastian Quintero: A seasoned pro who has a quick release; has settled into what he is at this point in his career, and is carrying a cap hit that's a bit steep for his production.
+Kai Whitlock: A steady, established pro who battles well in net; is close to a finished product already, and is a clear bargain on his current contract.
+Dawson Novak: A grizzled veteran who forces turnovers on the forecheck; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Mason Osgood: A grizzled veteran who moves the puck cleanly; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Caleb Tverdal: A reliable everyday contributor who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Aldo Lindqvist: A seasoned pro who logs tough defensive minutes; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Emil Sorrentino: A reliable everyday contributor who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Bastian Moreau: An ascending talent who logs tough defensive minutes; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Yusuf Zeller: A fresh-faced rookie who drives play through the middle; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Ivo Radley: A steady, established pro who sets up teammates well; is close to a finished product already, and is fairly paid for what he brings.
+Quinn Holloway: A reliable everyday contributor who competes hard along the boards; is close to a finished product already, and is fairly paid for what he brings.
+Milo Marchetti: A reliable everyday contributor who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Tobias Pruitt: A fresh-faced rookie who can get hot for stretches; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Isaiah Farrow: A fresh-faced rookie who logs tough defensive minutes; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Ivo Marchetti: A wily old-timer who brings speed off the wing; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Dawson Dubois: A player entering his prime who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Niko Kowalczyk: A player still finding his game who can get hot for stretches; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Viktor Esterly: A reliable everyday contributor who has a quick release; is close to a finished product already, and is fairly paid for what he brings.
+Viktor Fenwick: A reliable everyday contributor who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Felix Tverdal: A grizzled veteran who sets up teammates well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Henrik Fenwick: A player entering his prime who forces turnovers on the forecheck; is close to a finished product already, and is fairly paid for what he brings.
+Viktor Grafton: A wily old-timer who wins key faceoffs; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Ivo Iverson: A player still finding his game who defends the front of the net well; is close to a finished product already, and is a clear bargain on his current contract.
+Uri Pruitt: A grizzled veteran who brings speed off the wing; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Elias Hawkins: A player still finding his game who sets up teammates well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Pierre Yamamoto: A reliable everyday contributor who defends the front of the net well; is close to a finished product already, and is a clear bargain on his current contract.
+Henrik Hawkins: A steady, established pro who defends the front of the net well; is close to a finished product already, and is fairly paid for what he brings.
+Joaquin Jarrett: A seasoned pro who drives play through the middle; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Gideon Grafton: A steady, established pro who reads shots early; is close to a finished product already, and is a clear bargain on his current contract.
+Quinn Kowalczyk: A developing young player who competes hard along the boards; is close to a finished product already, and is a clear bargain on his current contract.
+Jasper Jovanovic: A seasoned pro who moves the puck cleanly; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Emil Okonkwo: A wily old-timer who drives play through the middle; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Elias Radley: An ascending talent who has a quick release; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Quinn Lindqvist: A developing young player who drives play through the middle; has a bit more room to grow into his game, and is fairly paid for what he brings.
+Bastian Novak: A steady, established pro who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Aaron Iverson: A seasoned pro who defends the front of the net well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Bastian Esterly: A seasoned pro who logs tough defensive minutes; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Gideon Tverdal: A seasoned pro who reads shots early; has settled into what he is at this point in his career, and is carrying a cap hit that's a bit steep for his production.
+Yusuf Lindqvist: A steady, established pro who brings speed off the wing; is close to a finished product already, and is fairly paid for what he brings.
+Viktor Sorrentino: A grizzled veteran who moves the puck cleanly; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Hugo Vasquez: A player entering his prime who finishes well in tight; is close to a finished product already, and is fairly paid for what he brings.
+Mason Lindqvist: An ascending talent who competes hard along the boards; has a bit more room to grow into his game, and is fairly paid for what he brings.
+Gavin Lindqvist: A player entering his prime who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Rhys Vasquez: A seasoned pro who can get hot for stretches; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Tobias Kowalczyk: A reliable everyday contributor who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Soren Yamamoto: A player entering his prime who drives play through the middle; is close to a finished product already, and is fairly paid for what he brings.
+Emil Jovanovic: A developing young player who defends the front of the net well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Zane Carrow: A developing young player who has a quick release; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Aldo Sorrentino: A developing young player who logs tough defensive minutes; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Zane Iverson: A raw, young talent who forces turnovers on the forecheck; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Wyatt Whitlock: A raw, young talent who logs tough defensive minutes; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Milo Jarrett: A reliable everyday contributor who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Kai Moreau: A steady, established pro who reads shots early; is close to a finished product already, and is a clear bargain on his current contract.
+Tobias Radley: An ascending talent who logs tough defensive minutes; has a bit more room to grow into his game, and is fairly paid for what he brings.
+Soren Esterly: A player entering his prime who drives play through the middle; is close to a finished product already, and is fairly paid for what he brings.
+Aldo Grafton: A grizzled veteran who can get hot for stretches; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Felix Sorrentino: A player still finding his game who finishes well in tight; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Wyatt Castellan: A player entering his prime who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Hugo Marchetti: A seasoned pro who drives play through the middle; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Emil Radley: A reliable everyday contributor who competes hard along the boards; is close to a finished product already, and is fairly paid for what he brings.
+Xavier Lindqvist: A grizzled veteran who defends the front of the net well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Aaron Lindgren: A reliable everyday contributor who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Emil Harwood: A reliable everyday contributor who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Kieran Novak: A developing young player who competes hard along the boards; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Tobias Lindgren: A reliable everyday contributor who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Pierre Galloway: A wily old-timer who drives play through the middle; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Caleb Whitlock: A wily old-timer who finishes well in tight; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Finn Galloway: A reliable everyday contributor who sets up teammates well; is close to a finished product already, and is a clear bargain on his current contract.
+Henrik Radley: A player entering his prime who battles well in net; is close to a finished product already, and is a clear bargain on his current contract.
+Felix Radley: A reliable everyday contributor who logs tough defensive minutes; is close to a finished product already, and is a clear bargain on his current contract.
+Finn Underhill: A seasoned pro who moves the puck cleanly; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Pierre Moreau: A developing young player who moves the puck cleanly; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Elias Farrow: A developing young player who logs tough defensive minutes; is close to a finished product already, and is a clear bargain on his current contract.
+Caleb Iverson: A reliable everyday contributor who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Cormac Esterly: A steady, established pro who creates space with speed; is close to a finished product already, and is fairly paid for what he brings.
+Yusuf Novak: A grizzled veteran who can get hot for stretches; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Joaquin Nilsen: A reliable everyday contributor who sets up teammates well; is close to a finished product already, and is fairly paid for what he brings.
+Uri Castellan: An ascending talent who finishes well in tight; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Isaiah Kessler: A player entering his prime who defends the front of the net well; is close to a finished product already, and is fairly paid for what he brings.
+Dawson Pruitt: An ascending talent who defends the front of the net well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Isaiah Holloway: A grizzled veteran who reads shots early; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Tobias Jarrett: A seasoned pro who wins key faceoffs; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Lucas Castellan: A grizzled veteran who sets up teammates well; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Jasper Tverdal: An ascending talent who brings speed off the wing; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Joaquin Brennan: A player entering his prime who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Felix Dubois: A seasoned pro who defends the front of the net well; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Milo Novak: A seasoned pro who has a quick release; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Nolan Lindgren: An ascending talent who moves the puck cleanly; is close to a finished product already, and is a clear bargain on his current contract.
+Zane Tverdal: A teenage prospect who battles well in net; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Zane Ivarsson: A raw, young talent who logs tough defensive minutes; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Ivo Brennan: A teenage prospect who has a quick release; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Uri Marchetti: A developing young player who brings speed off the wing; has a bit more room to grow into his game, and is fairly paid for what he brings.
+Dante Pruitt: A reliable everyday contributor who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Soren Jovanovic: A developing young player who wins key faceoffs; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Zane Draven: A fresh-faced rookie who defends the front of the net well; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Hugo Farrow: A player entering his prime who defends the front of the net well; is close to a finished product already, and is fairly paid for what he brings.
+Ivo Whitlock: A steady, established pro who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Uri Nilsen: A developing young player who logs tough defensive minutes; has a bit more room to grow into his game, and is fairly paid for what he brings.
+Soren Jarrett: A player still finding his game who sets up teammates well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Quinn Grafton: A raw, young talent who logs tough defensive minutes; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Dawson Iverson: A grizzled veteran who competes hard along the boards; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Niko Farrow: A fresh-faced rookie who finishes well in tight; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Rhys Jovanovic: A player still finding his game who battles well in net; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Finn Grafton: A player entering his prime who logs tough defensive minutes; is close to a finished product already, and is fairly paid for what he brings.
+Lucas Jovanovic: A reliable everyday contributor who moves the puck cleanly; is close to a finished product already, and is fairly paid for what he brings.
+Bastian Kowalczyk: An ascending talent who creates space with speed; is close to a finished product already, and is a clear bargain on his current contract.
+Dawson Esterly: A seasoned pro who sets up teammates well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Jasper Novak: A wily old-timer who moves the puck cleanly; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Cormac Yamamoto: A wily old-timer who reads shots early; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Pierre Harwood: An ascending talent who finishes well in tight; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Cormac Nilsen: A raw, young talent who sets up teammates well; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Viktor Underhill: A developing young player who drives play through the middle; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Joaquin Carrow: An ascending talent who logs tough defensive minutes; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Aaron Jovanovic: An ascending talent who defends the front of the net well; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Nolan Radley: A raw, young talent who has a quick release; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Milo Pruitt: A steady, established pro who defends the front of the net well; is close to a finished product already, and is fairly paid for what he brings.
+Hugo Eastman: A reliable everyday contributor who wins key faceoffs; is close to a finished product already, and is fairly paid for what he brings.
+Emil Farrow: A grizzled veteran who brings speed off the wing; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Rhys Brennan: A fresh-faced rookie who battles well in net; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Jasper Farrow: A steady, established pro who defends the front of the net well; is close to a finished product already, and is fairly paid for what he brings.
+Oscar Castellan: A developing young player who has a quick release; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Rhys Bellamy: A wily old-timer who moves the puck cleanly; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Brody Fenwick: A player still finding his game who logs tough defensive minutes; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Uri Lindgren: A wily old-timer who sets up teammates well; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Milo Dubois: An ascending talent who brings speed off the wing; is close to a finished product already, and is a clear bargain on his current contract.
+Leif Grafton: An ascending talent who wins key faceoffs; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Isaiah Quintero: A player entering his prime who reads shots early; is close to a finished product already, and is a clear bargain on his current contract.
+Quinn Osgood: A steady, established pro who defends the front of the net well; is close to a finished product already, and is fairly paid for what he brings.
+Soren Nilsen: An ascending talent who wins key faceoffs; is close to a finished product already, and is a clear bargain on his current contract.
+Rhys Sorrentino: A grizzled veteran who defends the front of the net well; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Felix Whitlock: A player still finding his game who logs tough defensive minutes; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Joaquin Radley: A grizzled veteran who can get hot for stretches; has settled into what he is at this point in his career, and is carrying a cap hit that's a bit steep for his production.
+Aldo Vasquez: A teenage prospect who drives play through the middle; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Kieran Brennan: A grizzled veteran who forces turnovers on the forecheck; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Felix Lindgren: A grizzled veteran who has a quick release; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Aldo Okonkwo: A raw, young talent who logs tough defensive minutes; has a bit more room to grow into his game, and is a clear bargain on his current contract.
+Bastian Vasquez: A player entering his prime who sets up teammates well; is close to a finished product already, and is fairly paid for what he brings.
+Gavin Whitlock: A wily old-timer who finishes well in tight; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Hugo Zeller: A wily old-timer who has a quick release; has settled into what he is at this point in his career, and is a clear bargain on his current contract.
+Caleb Okonkwo: A fresh-faced rookie who logs tough defensive minutes; still has real untapped upside if he keeps developing, and is a clear bargain on his current contract.
+Rhys Esterly: A reliable everyday contributor who drives play through the middle; is close to a finished product already, and is fairly paid for what he brings.
+Rhys Kessler: A seasoned pro who reads shots early; has settled into what he is at this point in his career, and is fairly paid for what he brings.
+Caleb Underhill: A wily old-timer who moves the puck cleanly; has settled into what he is at this point in his career, and is fairly paid for what he brings.

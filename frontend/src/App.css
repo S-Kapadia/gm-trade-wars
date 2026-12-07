@@ -42,7 +42,7 @@ body {
 }
 
 .sidebar {
-  width: 360px;
+  width: 400px;
   flex-shrink: 0;
   background: var(--panel);
   border-right: 1px solid var(--panel-border);
@@ -180,11 +180,23 @@ body {
   margin: 0 0 0.3rem 0;
 }
 
-.picks-list ul {
-  margin: 0;
-  padding-left: 1rem;
+.picks-year-row {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.15rem 0;
   font-size: 0.8rem;
-  color: var(--text);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.picks-year {
+  color: var(--ice);
+  font-weight: 700;
+  width: 2.5rem;
+  flex-shrink: 0;
+}
+
+.picks-rounds {
+  color: var(--text-dim);
 }
 
 .main {

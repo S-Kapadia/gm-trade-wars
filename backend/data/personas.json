@@ -1,0 +1,74 @@
+{
+  "rebuilder": {
+    "weights": {
+      "now": 0.2,
+      "ceiling": 0.5,
+      "youth": 0.3,
+      "efficiency": 0.1,
+      "cap": 0.2,
+      "picks": 1.2,
+      "own_bias": 1.0
+    },
+    "thresholds": { "accept": 5, "reject": -15 }
+  },
+  "contender": {
+    "weights": {
+      "now": 0.8,
+      "ceiling": 0.1,
+      "youth": 0.0,
+      "efficiency": 0.1,
+      "cap": 0.1,
+      "picks": 0.3,
+      "own_bias": 1.0
+    },
+    "thresholds": { "accept": 5, "reject": -15 }
+  },
+  "egomaniac": {
+    "weights": {
+      "now": 0.5,
+      "ceiling": 0.2,
+      "youth": 0.1,
+      "efficiency": 0.0,
+      "cap": 0.1,
+      "picks": 0.6,
+      "own_bias": 1.5
+    },
+    "thresholds": { "accept": 5, "reject": -15 }
+  },
+  "balanced": {
+    "weights": {
+      "now": 0.5,
+      "ceiling": 0.3,
+      "youth": 0.1,
+      "efficiency": 0.2,
+      "cap": 0.2,
+      "picks": 0.7,
+      "own_bias": 1.0
+    },
+    "thresholds": { "accept": 5, "reject": -15 }
+  },
+  "cap_strapped": {
+    "weights": {
+      "now": 0.5,
+      "ceiling": 0.2,
+      "youth": 0.1,
+      "efficiency": 0.3,
+      "cap": 0.8,
+      "picks": 0.6,
+      "own_bias": 1.0
+    },
+    "thresholds": { "accept": 5, "reject": -15 }
+  },
+  "analytics": {
+    "weights": {
+      "now": 0.4,
+      "ceiling": 0.3,
+      "youth": 0.1,
+      "efficiency": 0.6,
+      "cap": 0.3,
+      "picks": 0.8,
+      "own_bias": 1.0
+    },
+    "thresholds": { "accept": 5, "reject": -15 }
+  }
+}

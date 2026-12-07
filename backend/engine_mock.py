@@ -1,6 +1,7 @@
 import random
 
 import league as league_mod
+import valuation
 
 USER = league_mod.USER
 
@@ -8,58 +9,112 @@ USER = league_mod.USER
 _pending: dict = {}
 
 _LINES = {
-    "Saskatoon": {
+    "rebuilder": {
         "reject": [
-            "We're rebuilding — that doesn't bring back nearly enough young talent or picks for us.",
-            "Not close. We need futures, not what you're offering.",
+            "We're not selling our future for short-term pieces.",
+            "That doesn't bring back enough youth or picks for our rebuild.",
         ],
         "counter": [
-            "I can do this if you add {extra} — we need more futures.",
-            "Close, but throw in {extra} and we have a deal.",
+            "We like the pieces, but we need more futures to make this work.",
+            "Sweeten this with another asset and we're close.",
         ],
         "traded": [
-            "Deal. This fits our timeline perfectly.",
-            "Done. We'll take the picks and run.",
+            "Deal. This fits our timeline and brings back exactly what we need.",
+            "Done — restocking the cupboard with future assets.",
         ],
         "declined": [
-            "Your loss. We'll see you at the deadline.",
-            "Fine, walk away. The offer stands if you change your mind.",
+            "Fine, we'll keep developing internally.",
+            "No rush — we're building for the long term anyway.",
         ],
     },
-    "Quebec": {
+    "contender": {
         "reject": [
-            "We're all-in on winning now. I'm not selling that for this.",
-            "That doesn't move the needle for a contender. Pass.",
+            "We're not selling a piece of our core for this.",
+            "That doesn't help us win now. Pass.",
         ],
         "counter": [
-            "I can do this if you add {extra} — we're not giving up a piece of our core for less.",
-            "Add {extra} and we're talking. Otherwise, no.",
+            "We need a bit more to pull the trigger on this.",
+            "Close, but add something more and we have a deal.",
         ],
         "traded": [
-            "Deal. This helps us right now, which is all that matters.",
+            "Deal — this helps us win right now.",
             "Done. Championship window stays open.",
         ],
         "declined": [
-            "Suit yourself. We're not desperate.",
-            "No problem. We'll find this somewhere else.",
+            "No problem, we're not desperate.",
+            "We'll find this somewhere else.",
         ],
     },
-    "Hartford": {
+    "egomaniac": {
         "reject": [
-            "You clearly don't understand how good my guy is. Pass.",
-            "That's insulting, frankly. Try again with a real offer.",
+            "You clearly don't understand how good my guys are. Pass.",
+            "That's insulting. Try again.",
         ],
         "counter": [
-            "I can do this if you add {extra} — my guy is worth more than you think.",
-            "Throw in {extra} and I'll consider it, but only because I'm feeling generous.",
+            "I'll need more to let my guy walk out the door.",
+            "Add a bit more — my players are worth a premium.",
         ],
         "traded": [
-            "Fine. You're lucky I'm in a good mood today.",
+            "Fine, you got lucky today.",
             "Deal. Tell everyone who gave this up.",
         ],
         "declined": [
-            "Typical. Nobody appreciates star power anymore.",
-            "Whatever. His value only goes up from here.",
+            "Typical. Nobody appreciates star power.",
+            "Whatever — his value only goes up from here.",
+        ],
+    },
+    "balanced": {
+        "reject": [
+            "That doesn't quite work for us on either side.",
+            "We'll pass on this one.",
+        ],
+        "counter": [
+            "We're close — add a little more and we're there.",
+            "Almost there, just needs a bit more.",
+        ],
+        "traded": [
+            "Deal, that works for both sides.",
+            "Done — fair trade for everyone.",
+        ],
+        "declined": [
+            "No hard feelings, maybe another time.",
+            "We'll keep the door open for next time.",
+        ],
+    },
+    "cap_strapped": {
+        "reject": [
+            "We're too tight against the cap for this one.",
+            "Can't make the money work on our end.",
+        ],
+        "counter": [
+            "We need more value to make the cap math work.",
+            "Add a bit more — we're squeezed against the cap.",
+        ],
+        "traded": [
+            "Deal — the cap number works for us.",
+            "Done, that fits under our cap.",
+        ],
+        "declined": [
+            "Understood, the cap situation is tough right now.",
+            "We'll have to pass for now.",
+        ],
+    },
+    "analytics": {
+        "reject": [
+            "The numbers don't support this trade for us.",
+            "Our models say no on this one.",
+        ],
+        "counter": [
+            "The numbers need a bit more on your side.",
+            "Add some value and the model says yes.",
+        ],
+        "traded": [
+            "Deal — the numbers line up.",
+            "Done, this checks out across our models.",
+        ],
+        "declined": [
+            "The data says we're fine walking away.",
+            "No deal — the numbers don't move for us.",
         ],
     },
 }
@@ -76,72 +131,89 @@ def _parse(text: str, user_team: dict, rival_team: dict):
     return give, receive
 
 
+def _unknown_rival(rival: str) -> dict:
+    return {
+        "outcome": "invalid",
+        "message": "",
+        "errors": [f"Unknown rival team: {rival}"],
+        "give": [],
+        "receive": [],
+    }
+
+
+def _build_counter(league: dict, rival: str, user_team: dict, give: list, receive: list, persona: str):
+    personas = valuation.load_personas()
+    weights = personas[persona]["weights"]
+    accept_threshold = personas[persona]["thresholds"]["accept"]
+
+    candidates = [a for a in _assets_of(user_team) if a not in give]
+    candidates.sort(key=lambda a: valuation.asset_value(
+        next((p for p in user_team["players"] if p["name"] == a), a), weights
+    ))
+
+    counter_give = list(give)
+    for extra in candidates:
+        tentative_give = counter_give + [extra]
+        if league_mod.validate(league, rival, tentative_give, receive) == []:
+            counter_give = tentative_give
+            surplus = valuation.evaluate_trade(league, rival, counter_give, receive)["surplus"]
+            if surplus >= accept_threshold:
+                return counter_give
+
+    return None
+
+
 def run_offer(rival: str, text: str) -> dict:
     league = league_mod.load()
 
     if rival == USER or rival not in league["teams"]:
-        return {
-            "outcome": "invalid",
-            "message": "",
-            "errors": [f"Unknown rival team: {rival}"],
-            "give": [],
-            "receive": [],
-        }
+        return _unknown_rival(rival)
 
     _pending.pop(rival, None)
 
     user_team = league["teams"][USER]
     rival_team = league["teams"][rival]
+    persona = rival_team["gm_persona"]
     give, receive = _parse(text, user_team, rival_team)
 
     errors = league_mod.validate(league, rival, give, receive)
     if errors:
         return {"outcome": "invalid", "message": "", "errors": errors, "give": [], "receive": []}
 
-    outcome = random.choices(["reject", "counter", "traded"], weights=[0.35, 0.40, 0.25])[0]
+    verdict = valuation.evaluate_trade(league, rival, give, receive)["verdict_hint"]
 
-    if outcome == "reject":
-        message = random.choice(_LINES[rival]["reject"])
-        return {"outcome": "reject", "message": message, "errors": [], "give": [], "receive": []}
-
-    if outcome == "traded":
-        message = random.choice(_LINES[rival]["traded"])
+    if verdict == "accept":
+        message = random.choice(_LINES[persona]["traded"])
         return {"outcome": "traded", "message": message, "errors": [], "give": give, "receive": receive}
 
-    # outcome == "counter": find a validated extra ask from the user's own assets
-    candidates = [a for a in _assets_of(user_team) if a not in give]
-    for extra in candidates:
-        counter_give = give + [extra]
-        counter_receive = receive
-        if league_mod.validate(league, rival, counter_give, counter_receive) == []:
-            template = random.choice(_LINES[rival]["counter"])
-            message = template.format(extra=extra)
-            _pending[rival] = {"give": counter_give, "receive": counter_receive}
-            return {
-                "outcome": "counter",
-                "message": message,
-                "errors": [],
-                "give": counter_give,
-                "receive": counter_receive,
-            }
+    if verdict == "reject":
+        message = random.choice(_LINES[persona]["reject"])
+        return {"outcome": "reject", "message": message, "errors": [], "give": [], "receive": []}
 
-    # no valid counter could be built - fall back to a flat rejection
-    message = random.choice(_LINES[rival]["reject"])
-    return {"outcome": "reject", "message": message, "errors": [], "give": [], "receive": []}
+    # verdict == "counter": try to build a validated, accept-worthy counter
+    counter_give = _build_counter(league, rival, user_team, give, receive, persona)
+    if counter_give is None:
+        message = random.choice(_LINES[persona]["reject"])
+        return {"outcome": "reject", "message": message, "errors": [], "give": [], "receive": []}
+
+    message = random.choice(_LINES[persona]["counter"])
+    _pending[rival] = {"give": counter_give, "receive": receive}
+    return {
+        "outcome": "counter",
+        "message": message,
+        "errors": [],
+        "give": counter_give,
+        "receive": receive,
+    }
 
 
 def run_respond(rival: str, choice: str) -> dict:
     league = league_mod.load()
 
     if rival == USER or rival not in league["teams"]:
-        return {
-            "outcome": "invalid",
-            "message": "",
-            "errors": [f"Unknown rival team: {rival}"],
-            "give": [],
-            "receive": [],
-        }
+        return _unknown_rival(rival)
 
+    persona = league["teams"][rival]["gm_persona"]
     pending = _pending.get(rival)
     if pending is None:
         return {
@@ -154,7 +226,7 @@ def run_respond(rival: str, choice: str) -> dict:
 
     if choice == "decline":
         _pending.pop(rival, None)
-        message = random.choice(_LINES[rival]["declined"])
+        message = random.choice(_LINES[persona]["declined"])
         return {"outcome": "declined", "message": message, "errors": [], "give": [], "receive": []}
 
     if choice == "accept":
@@ -162,7 +234,7 @@ def run_respond(rival: str, choice: str) -> dict:
         _pending.pop(rival, None)
         if errors:
             return {"outcome": "invalid", "message": "", "errors": errors, "give": [], "receive": []}
-        message = random.choice(_LINES[rival]["traded"])
+        message = random.choice(_LINES[persona]["traded"])
         return {
             "outcome": "traded",
             "message": message,
