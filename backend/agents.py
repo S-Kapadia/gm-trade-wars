@@ -1,4 +1,4 @@
-# Defines the rival GM agent(s) — persona prompts, LLM calls, and negotiation decision logic (LangChain/LangGraph to be added here).
+# Offer parser + rival GM agents.
 import os
 from dotenv import load_dotenv
 load_dotenv()
@@ -7,8 +7,18 @@ from pydantic import BaseModel, Field
 from langchain.chat_models import init_chat_model
 from langchain_core.prompts import ChatPromptTemplate
 from league import load, USER
+from typing import Literal
+from langchain.agents import create_agent
+from tools import get_player, get_team_needs, evaluate_trade
+from langchain_core.rate_limiters import InMemoryRateLimiter
 
-parser_llm = init_chat_model(os.getenv("PARSER_MODEL"))
+# 15 requests/min = 0.25/sec; stay a bit under that as a limiter
+parser_limiter = InMemoryRateLimiter(requests_per_second=0.2, max_bucket_size=1)
+gm_limiter = InMemoryRateLimiter(requests_per_second=0.2, max_bucket_size=1)
+
+parser_llm = init_chat_model(os.getenv("PARSER_MODEL"), rate_limiter=parser_limiter)
+gm_llm = init_chat_model(os.getenv("MODEL"), rate_limiter=gm_limiter)
+
 
 class TradeOffer(BaseModel):
     give: list[str] = Field(description="Players or picks the USER sends away. Must come from Your Team's roster, written exactly as listed there.")   
@@ -60,15 +70,94 @@ def parse_offer(text: str, rival: str) -> TradeOffer:
         config={"run_name": "parse_offer", "tags": ["parser"], "metadata": {"rival": rival}},
     )
 
+
+class GMDecision(BaseModel):
+    decision: Literal["accept", "reject", "counter"] = Field(
+        description="Your final decision on the user's offer."
+    )
+    message: str = Field(
+        description="Your in-character reply to the user, 1-3 sentences. Trash talk allowed."
+    )
+    counter_give: list[str] = Field(
+        default_factory=list,
+        description="Only if countering: exact asset names the USER would send to you.",
+    )
+    counter_receive: list[str] = Field(
+        default_factory=list,
+        description="Only if countering: exact asset names the USER would get from you.",
+    )
+
+
+BASE_GM_PROMPT = """You are the general manager of {team}, negotiating a trade with the user.
+
+How to decide:
+1. Call evaluate_trade with the user's offer (give = what the user sends, receive = what the user wants from you).
+2. Only call get_player or get_team_needs if evaluate_trade's result isn't enough to decide.
+   Never call the same tool twice with the same arguments.
+3. Treat verdict_hint as advice from your analytics department. Usually follow it,
+   but your personality can push you slightly either way.
+4. If evaluate_trade says the trade is illegal, reject it and say why in character.
+5. If you counter, ask for the smallest addition that makes the deal worth it for you
+   (prefer later-round picks or depth players), then call evaluate_trade on your counter
+   to confirm it's legal and favourable before proposing it.
+
+Stay in character. Never mention tools, surplus numbers, or "analytics department" directly;
+talk like a real GM.
+
+Your personality:
+{persona}"""
+
+PERSONAS = {
+    "rebuilder": "You're mid-rebuild. You love young players with high potential and draft picks. "
+                 "Veterans over 30 are dead weight to you.",
+    "contender": "You're all-in on winning the Cup this year. You'll pay in picks and prospects for "
+                 "proven players who help now. You're impatient.",
+    "egomaniac": "You believe your players are worth far more than everyone says. You're arrogant, "
+                 "dismissive of lowball offers, and love to brag about your roster.",
+    "balanced": "You're calm and fair. You want value both now and later, and you respect a good-faith offer.",
+    "cap_strapped": "You're right up against the salary cap. Shedding salary matters more to you than "
+                    "almost anything. You're wary of taking on big contracts.",
+    "analytics": "You trust numbers over reputation. You care about value per dollar and talk like a "
+                 "spreadsheet came to life.",
+}
+
+
+def gm_prompt(team: str) -> str:
+    persona = load()["teams"][team]["gm_persona"]
+    return BASE_GM_PROMPT.format(team=team, persona=PERSONAS[persona])
+
+
+GM_TOOLS = [get_player, get_team_needs, evaluate_trade]
+
+
+def make_gm(team: str):
+    return create_agent(
+        model=gm_llm,
+        tools=GM_TOOLS,
+        system_prompt=gm_prompt(team),
+        response_format=GMDecision,
+    )
+
+
+def ask_gm(team: str, give: list[str], receive: list[str]) -> GMDecision:
+    gm = make_gm(team)
+    offer = f"Trade offer: I send you {give} and I want {receive} in return."
+    result = gm.invoke(
+        {"messages": [{"role": "user", "content": offer}]},
+        config={"run_name": f"gm_{team}", "tags": ["gm"], "metadata": {"rival": team}},
+    )
+    return result["structured_response"]
+
+
+
 if __name__ == "__main__":
     tests = [
-        "Hugo Zeller for Zane Draven",                    # exact names
-        "Whitlock for Marchetti",                         # last names only
-        "my 2028 first for their best prospect",          # vague pick + vague player
-        "Gavin Whitlock and a 3rd for Soren Jovanovic",   # pick with no year
-        "Okonkwo for Zane",                               # ambiguous: 2 Okonkwos on your team, 3 Zanes on theirs
-        "Rhys Kessler for Joaquin Grafton",               # Grafton plays for Hollowford, not Saskatoon
-        "lol trade me everything",                        # nonsense
+        (["Hugo Zeller"], ["Ivo Brennan"]),                         # old vet for top prospect → expect reject
+        (["Aldo Okonkwo", "Your Team 2027 1st"], ["Zane Draven"]),  # massive overpay → expect accept
+        (["Gavin Whitlock"], ["Soren Jovanovic"]),                  # closer call → maybe counter
     ]
-    for t in tests:
-        print(t, "->", parse_offer(t, "Saskatoon"))
+    for give, receive in tests:
+        d = ask_gm("Saskatoon", give, receive)
+        print(f"\n{give} for {receive}\n -> {d.decision}: {d.message}")
+        if d.decision == "counter":
+            print(f"    counter: you give {d.counter_give}, you get {d.counter_receive}")
