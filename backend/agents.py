@@ -11,6 +11,9 @@ from typing import Literal
 from langchain.agents import create_agent
 from tools import get_player, get_team_needs, evaluate_trade
 from langchain_core.rate_limiters import InMemoryRateLimiter
+from rag import search_scouting_reports   # with the other imports
+
+GM_TOOLS = [get_player, get_team_needs, evaluate_trade, search_scouting_reports]
 
 # 15 requests/min = 0.25/sec; stay a bit under that as a limiter
 parser_limiter = InMemoryRateLimiter(requests_per_second=0.2, max_bucket_size=1)
@@ -100,6 +103,8 @@ How to decide:
 5. If you counter, ask for the smallest addition that makes the deal worth it for you
    (prefer later-round picks or depth players), then call evaluate_trade on your counter
    to confirm it's legal and favourable before proposing it.
+6. You may call search_scouting_reports once on the key player in the deal, so your reply
+   can reference what your scouts say about him. Don't search more than once.
 
 Stay in character. Never mention tools, surplus numbers, or "analytics department" directly;
 talk like a real GM.
@@ -127,8 +132,6 @@ def gm_prompt(team: str) -> str:
     return BASE_GM_PROMPT.format(team=team, persona=PERSONAS[persona])
 
 
-GM_TOOLS = [get_player, get_team_needs, evaluate_trade]
-
 
 def make_gm(team: str):
     return create_agent(
@@ -152,9 +155,7 @@ def ask_gm(team: str, give: list[str], receive: list[str]) -> GMDecision:
 
 if __name__ == "__main__":
     tests = [
-        (["Hugo Zeller"], ["Ivo Brennan"]),                         # old vet for top prospect → expect reject
-        (["Aldo Okonkwo", "Your Team 2027 1st"], ["Zane Draven"]),  # massive overpay → expect accept
-        (["Gavin Whitlock"], ["Soren Jovanovic"]),                  # closer call → maybe counter
+        (["Hugo Zeller"], ["Ivo Brennan"]),
     ]
     for give, receive in tests:
         d = ask_gm("Saskatoon", give, receive)

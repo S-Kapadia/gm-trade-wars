@@ -8,3 +8,4 @@ langchain-openai
 langchain-google-genai
 langgraph
 langsmith
+numpy
