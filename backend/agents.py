@@ -12,6 +12,8 @@ from langchain.agents import create_agent
 from tools import get_player, get_team_needs, evaluate_trade
 from langchain_core.rate_limiters import InMemoryRateLimiter
 from rag import search_scouting_reports   # with the other imports
+from langchain.agents.middleware import ModelFallbackMiddleware   # with the imports
+
 
 GM_TOOLS = [get_player, get_team_needs, evaluate_trade, search_scouting_reports]
 
@@ -21,6 +23,9 @@ gm_limiter = InMemoryRateLimiter(requests_per_second=0.2, max_bucket_size=1)
 
 parser_llm = init_chat_model(os.getenv("PARSER_MODEL"), rate_limiter=parser_limiter)
 gm_llm = init_chat_model(os.getenv("MODEL"), rate_limiter=gm_limiter)
+
+backup_limiter = InMemoryRateLimiter(requests_per_second=0.2, max_bucket_size=1)
+backup_llm = init_chat_model(os.getenv("BACKUP_MODEL"), rate_limiter=backup_limiter)
 
 
 class TradeOffer(BaseModel):
@@ -60,7 +65,9 @@ RIVAL TEAM ({rival}):
     ("human", "{text}"),
 ])
 
-parse_chain = parse_prompt | parser_llm.with_structured_output(TradeOffer)
+parse_chain = parse_prompt | parser_llm.with_structured_output(TradeOffer).with_fallbacks(
+    [backup_llm.with_structured_output(TradeOffer)]
+)
 
 def parse_offer(text: str, rival: str) -> TradeOffer:
     return parse_chain.invoke(
@@ -139,6 +146,7 @@ def make_gm(team: str):
         tools=GM_TOOLS,
         system_prompt=gm_prompt(team),
         response_format=GMDecision,
+        middleware=[ModelFallbackMiddleware(backup_llm)],
     )
 
 
