@@ -79,6 +79,11 @@ def route_after_counter(state: TradeState) -> str:
     return "apply" if state["outcome"] == "accept" else END
 
 
+def route_start(state: TradeState) -> str:
+    # Structured offer from the UI (exact names already) -> skip the parser
+    return "validate" if state.get("give") or state.get("receive") else "parse"
+
+
 builder = StateGraph(TradeState)
 builder.add_node("parse", parse_node)
 builder.add_node("validate", validate_node)
@@ -86,7 +91,7 @@ builder.add_node("gm", gm_node)
 builder.add_node("counter", counter_node)
 builder.add_node("apply", apply_node)
 
-builder.add_edge(START, "parse")
+builder.add_conditional_edges(START, route_start, ["parse", "validate"])
 builder.add_edge("parse", "validate")
 builder.add_conditional_edges("validate", route_after_validate, ["gm", END])
 builder.add_conditional_edges("gm", route_after_gm, ["apply", "counter", END])

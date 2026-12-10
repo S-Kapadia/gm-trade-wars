@@ -4,7 +4,7 @@ from pydantic import BaseModel
 
 import league
 
-USE_MOCK = True
+USE_MOCK = False
 
 if USE_MOCK:
     from engine_mock import run_offer, run_respond
@@ -23,7 +23,9 @@ app.add_middleware(
 
 class OfferRequest(BaseModel):
     rival: str
-    text: str
+    text: str = ""
+    give: list[str] = []
+    receive: list[str] = []
 
 
 class RespondRequest(BaseModel):
@@ -38,7 +40,7 @@ def get_league():
 
 @app.post("/offer")
 def post_offer(req: OfferRequest):
-    return run_offer(req.rival, req.text)
+    return run_offer(req.rival, req.text, req.give, req.receive)
 
 
 @app.post("/respond")

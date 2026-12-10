@@ -163,7 +163,8 @@ def _build_counter(league: dict, rival: str, user_team: dict, give: list, receiv
     return None
 
 
-def run_offer(rival: str, text: str) -> dict:
+def run_offer(rival: str, text: str = "", give: list[str] | None = None,
+              receive: list[str] | None = None) -> dict:
     league = league_mod.load()
 
     if rival == USER or rival not in league["teams"]:
@@ -174,7 +175,10 @@ def run_offer(rival: str, text: str) -> dict:
     user_team = league["teams"][USER]
     rival_team = league["teams"][rival]
     persona = rival_team["gm_persona"]
-    give, receive = _parse(text, user_team, rival_team)
+    if give or receive:
+        give, receive = give or [], receive or []
+    else:
+        give, receive = _parse(text, user_team, rival_team)
 
     errors = league_mod.validate(league, rival, give, receive)
     if errors:

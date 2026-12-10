@@ -160,9 +160,13 @@ The game engine (`engine_mock.py` for now, `engine.py` later) exposes two functi
 this exact contract, which `backend/main.py` wraps in FastAPI routes:
 
 ```
-run_offer(rival: str, text: str) -> dict
+run_offer(rival: str, text: str = "", give: list[str] = [], receive: list[str] = []) -> dict
 run_respond(rival: str, choice: "accept" | "decline") -> dict
 ```
+
+`run_offer` accepts either a typed `text` offer (parsed by the LLM into `give`/
+`receive`) or an already-structured `give`/`receive` pair from the UI's trade
+builder, which skips the parser entirely.
 
 Both return:
 
@@ -184,7 +188,7 @@ calls `run_respond`, which returns `"traded"`, `"declined"`, or `"invalid"`.
 | Method | Path | Body | Returns |
 |---|---|---|---|
 | GET | `/league` | — | `league.load()` — the full league state |
-| POST | `/offer` | `{"rival": str, "text": str}` | `run_offer(rival, text)` |
+| POST | `/offer` | `{"rival": str, "text": str, "give": [str], "receive": [str]}` | `run_offer(rival, text, give, receive)` |
 | POST | `/respond` | `{"rival": str, "choice": "accept"\|"decline"}` | `run_respond(rival, choice)` |
 | POST | `/reset` | — | `league.reset()` — restores `data/teams.json` from `data/teams.seed.json` |
 

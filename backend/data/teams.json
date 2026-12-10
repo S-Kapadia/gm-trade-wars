@@ -3,7 +3,6 @@
   "teams": {
     "Your Team": {
       "picks": [
-        "Your Team 2027 1st",
         "Your Team 2027 2nd",
         "Your Team 2027 3rd",
         "Your Team 2027 4th",
@@ -58,14 +57,6 @@
           "cap_hit": 2.2
         },
         {
-          "name": "Hugo Zeller",
-          "pos": "RW",
-          "age": 38,
-          "rating": 79,
-          "potential": 79,
-          "cap_hit": 3.1
-        },
-        {
           "name": "Caleb Okonkwo",
           "pos": "D",
           "age": 21,
@@ -96,6 +87,14 @@
           "rating": 81,
           "potential": 81,
           "cap_hit": 5.8
+        },
+        {
+          "name": "Pierre Harwood",
+          "pos": "LW",
+          "age": 24,
+          "rating": 89,
+          "potential": 93,
+          "cap_hit": 4.6
         }
       ]
     },
@@ -1724,14 +1723,6 @@
           "cap_hit": 5.8
         },
         {
-          "name": "Niko Kowalczyk",
-          "pos": "G",
-          "age": 22,
-          "rating": 77,
-          "potential": 83,
-          "cap_hit": 3.8
-        },
-        {
           "name": "Viktor Esterly",
           "pos": "RW",
           "age": 26,
@@ -1778,6 +1769,14 @@
           "rating": 78,
           "potential": 79,
           "cap_hit": 2.5
+        },
+        {
+          "name": "Hugo Zeller",
+          "pos": "RW",
+          "age": 38,
+          "rating": 79,
+          "potential": 79,
+          "cap_hit": 3.1
         }
       ],
       "gm_persona": "contender"
@@ -2009,7 +2008,8 @@
         "Thornbury 2030 4th",
         "Thornbury 2030 5th",
         "Thornbury 2030 6th",
-        "Thornbury 2030 7th"
+        "Thornbury 2030 7th",
+        "Your Team 2027 1st"
       ],
       "players": [
         {
@@ -2061,20 +2061,20 @@
           "cap_hit": 6.8
         },
         {
-          "name": "Pierre Harwood",
-          "pos": "LW",
-          "age": 24,
-          "rating": 89,
-          "potential": 93,
-          "cap_hit": 4.6
-        },
-        {
           "name": "Cormac Nilsen",
           "pos": "C",
           "age": 21,
           "rating": 77,
           "potential": 88,
           "cap_hit": 1.7
+        },
+        {
+          "name": "Niko Kowalczyk",
+          "pos": "G",
+          "age": 22,
+          "rating": 77,
+          "potential": 83,
+          "cap_hit": 3.8
         }
       ],
       "gm_persona": "cap_strapped"
